@@ -1,0 +1,5977 @@
+[
+  {
+    "id": "19hz-0",
+    "name": "Music & Love w/ Paul Goodyear",
+    "artists": [
+      "Music",
+      "Love",
+      "Paul Goodyear"
+    ],
+    "venue": "The Endup",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803868+00:00"
+  },
+  {
+    "id": "19hz-1",
+    "name": "Home Off The Playa: Black Panda, Damn Daniel, DaVanchy, DJ Cue, Kristen Lush, Lana w/ A K, The DJred Panda, Truckstop, Wolfie",
+    "artists": [
+      "Black Panda",
+      "Damn Daniel",
+      "DaVanchy",
+      "DJ Cue",
+      "Kristen Lush"
+    ],
+    "venue": "Seventh West",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803887+00:00"
+  },
+  {
+    "id": "19hz-2",
+    "name": "First Fridays with Deep Legends + Ground Up: Caitlyn, Aaron D Schwartz, Ernesto Cruz, Roman Robb, Korey, Relm, Jose",
+    "artists": [
+      "Caitlyn",
+      "Aaron D Schwartz",
+      "Ernesto Cruz",
+      "Roman Robb",
+      "Korey"
+    ],
+    "venue": "SoFA District outside The Continental",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803897+00:00"
+  },
+  {
+    "id": "19hz-3",
+    "name": "Rave & Bowl: Two Gee + Merdok + Dante Virgil + Bendi + Techedelic + Huddy Mojo",
+    "artists": [
+      "Two Gee",
+      "Merdok",
+      "Dante Virgil",
+      "Bendi",
+      "Techedelic"
+    ],
+    "venue": "Homestead Bowl & X-Bar",
+    "city": "Cupertino",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803905+00:00"
+  },
+  {
+    "id": "19hz-4",
+    "name": "Bar Mast Vol. 5",
+    "artists": [
+      "Bar Mast Vol. 5"
+    ],
+    "venue": "Mast Coffee",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803913+00:00"
+  },
+  {
+    "id": "19hz-5",
+    "name": "DJ Expo, DJ Epik",
+    "artists": [
+      "DJ Expo",
+      "DJ Epik"
+    ],
+    "venue": "Legend Has It",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803920+00:00"
+  },
+  {
+    "id": "19hz-6",
+    "name": "After Dark feat. Forest Green, DJ Seven & Rose Red",
+    "artists": [
+      "After Dark feat. Forest Green",
+      "DJ Seven",
+      "Rose Red"
+    ],
+    "venue": "BuzzWorks",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803927+00:00"
+  },
+  {
+    "id": "19hz-7",
+    "name": "Deltron 3030",
+    "artists": [
+      "Deltron 3030"
+    ],
+    "venue": "The Regency Ballroom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803934+00:00"
+  },
+  {
+    "id": "19hz-8",
+    "name": "United We Dance",
+    "artists": [
+      "United We Dance"
+    ],
+    "venue": "Ace Of Spades",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803941+00:00"
+  },
+  {
+    "id": "19hz-9",
+    "name": "Depth w/ Brown Sugar, Cocoa Crescendo, DJ Cavem, Kilowav, Phenny, Selecta MC, and Soul7",
+    "artists": [
+      "Depth",
+      "Brown Sugar",
+      "Cocoa Crescendo",
+      "DJ Cavem",
+      "Kilowav"
+    ],
+    "venue": "620 Jones",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803948+00:00"
+  },
+  {
+    "id": "19hz-10",
+    "name": "Donald Glaude",
+    "artists": [
+      "Donald Glaude"
+    ],
+    "venue": "Paname",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803955+00:00"
+  },
+  {
+    "id": "19hz-11",
+    "name": "[ SECTOR_X ]: Sienna Sleep, Type R, W.T.S., Acelmeans, Enable Secret, 3Bveritas, Self Displacer, Sydneekim",
+    "artists": [
+      "Sienna Sleep",
+      "Type R",
+      "W.T.S.",
+      "Acelmeans",
+      "Enable Secret"
+    ],
+    "venue": "TBA",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803962+00:00"
+  },
+  {
+    "id": "19hz-12",
+    "name": "Groove Global: Goodboybenjie, Marky Method, Camillionaire, Vascell, Mikel",
+    "artists": [
+      "Goodboybenjie",
+      "Marky Method",
+      "Camillionaire",
+      "Vascell",
+      "Mikel"
+    ],
+    "venue": "Mr. Mahjong's",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803969+00:00"
+  },
+  {
+    "id": "19hz-13",
+    "name": "Mph",
+    "artists": [
+      "Mph"
+    ],
+    "venue": "Lowbrau",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803976+00:00"
+  },
+  {
+    "id": "19hz-14",
+    "name": "Telykast",
+    "artists": [
+      "Telykast"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803983+00:00"
+  },
+  {
+    "id": "19hz-15",
+    "name": "Danes Dance Emproium",
+    "artists": [
+      "Danes Dance Emproium"
+    ],
+    "venue": "Bar Part Time",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803990+00:00"
+  },
+  {
+    "id": "19hz-16",
+    "name": "Guera, Adios Gloom",
+    "artists": [
+      "Guera",
+      "Adios Gloom"
+    ],
+    "venue": "Still OG",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.803997+00:00"
+  },
+  {
+    "id": "19hz-17",
+    "name": "Mustache Disko - Afterparty For The Heads: Mike Gushansky, DJ M3, Discotoshi, DJ Marlowe, Rusty Midway, Cole Odin, Mr. Matias, Nowandformerly, Sabertooth Vagina",
+    "artists": [
+      "Mike Gushansky",
+      "DJ M3",
+      "Discotoshi",
+      "DJ Marlowe",
+      "Rusty Midway"
+    ],
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804005+00:00"
+  },
+  {
+    "id": "19hz-18",
+    "name": "999999999",
+    "artists": [
+      "999999999"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804012+00:00"
+  },
+  {
+    "id": "19hz-19",
+    "name": "Ciszak",
+    "artists": [
+      "Ciszak"
+    ],
+    "venue": "Fulton 55",
+    "city": "Fresno",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804020+00:00"
+  },
+  {
+    "id": "19hz-20",
+    "name": "Global Grooves Presents: Jaage",
+    "artists": [
+      "Jaage"
+    ],
+    "venue": "Phonobar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804027+00:00"
+  },
+  {
+    "id": "19hz-21",
+    "name": "Oakland First Friday w/ DJs Good Question, Monkeyman, Huffy",
+    "artists": [
+      "Oakland First Friday",
+      "DJs Good Question",
+      "Monkeyman",
+      "Huffy"
+    ],
+    "venue": "Thee Stork Club",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804035+00:00"
+  },
+  {
+    "id": "19hz-22",
+    "name": "Takuya Nakamura (hybrid set)",
+    "artists": [
+      "Takuya Nakamura (hybrid set)"
+    ],
+    "venue": "Gray Area",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804042+00:00"
+  },
+  {
+    "id": "19hz-23",
+    "name": "V.I.P.P. Feat. DJ Deft",
+    "artists": [
+      "V.I.P.P. Feat. DJ Deft"
+    ],
+    "venue": "White Horse Inn",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804049+00:00"
+  },
+  {
+    "id": "19hz-24",
+    "name": "Tim Engelhardt + Nico Morano",
+    "artists": [
+      "Tim Engelhardt",
+      "Nico Morano"
+    ],
+    "venue": "Madarae",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804056+00:00"
+  },
+  {
+    "id": "19hz-25",
+    "name": "Fraktured Nc/Gv",
+    "artists": [
+      "Fraktured Nc/Gv"
+    ],
+    "venue": "Crazy Horse Saloon",
+    "city": "Nevada City",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804064+00:00"
+  },
+  {
+    "id": "19hz-26",
+    "name": "Dark Sparkle: Miz Margo, Sage, Chat Noir",
+    "artists": [
+      "Miz Margo",
+      "Sage",
+      "Chat Noir"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804071+00:00"
+  },
+  {
+    "id": "19hz-27",
+    "name": "Massane, Jonny Atom, Chef Lex",
+    "artists": [
+      "Massane",
+      "Jonny Atom",
+      "Chef Lex"
+    ],
+    "venue": "Audio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804079+00:00"
+  },
+  {
+    "id": "19hz-28",
+    "name": "Jus Dance",
+    "artists": [
+      "Jus Dance"
+    ],
+    "venue": "Cardiff & Cocktails",
+    "city": "Campbell",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804086+00:00"
+  },
+  {
+    "id": "19hz-29",
+    "name": "Labubu Rave in the Castro: DJ Nelson Fox",
+    "artists": [
+      "DJ Nelson Fox"
+    ],
+    "venue": "Qbar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804094+00:00"
+  },
+  {
+    "id": "19hz-30",
+    "name": "Redlight Rave - Swade, a10, Eden, Jacobe",
+    "artists": [
+      "Redlight Rave - Swade",
+      "a10",
+      "Eden",
+      "Jacobe"
+    ],
+    "venue": "Redlight Lounge",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804101+00:00"
+  },
+  {
+    "id": "19hz-31",
+    "name": "Third Party",
+    "artists": [
+      "Third Party"
+    ],
+    "venue": "Pure Nightclub",
+    "city": "Sunnyvale",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804108+00:00"
+  },
+  {
+    "id": "19hz-32",
+    "name": "Hawthorn Feat. Otebnsolrac + Rekoh From Reno",
+    "artists": [
+      "Hawthorn Feat. Otebnsolrac",
+      "Rekoh From Reno"
+    ],
+    "venue": "Hawthorn",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804116+00:00"
+  },
+  {
+    "id": "19hz-33",
+    "name": "Midnight Sessions: Jokr, Grail, Flaco, Shadowspirit",
+    "artists": [
+      "Jokr",
+      "Grail",
+      "Flaco",
+      "Shadowspirit"
+    ],
+    "venue": "Underground",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804123+00:00"
+  },
+  {
+    "id": "19hz-34",
+    "name": "Paradise Found In The Villa",
+    "artists": [
+      "Paradise Found In The Villa"
+    ],
+    "venue": "Bergerac",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804130+00:00"
+  },
+  {
+    "id": "19hz-35",
+    "name": "Sickick",
+    "artists": [
+      "Sickick"
+    ],
+    "venue": "Temple Nightclub",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804138+00:00"
+  },
+  {
+    "id": "19hz-36",
+    "name": "Peer: Aztekan, Declan James, Secus, Soundswhile, Annika Wolfe & Adra",
+    "artists": [
+      "Aztekan",
+      "Declan James",
+      "Secus",
+      "Soundswhile",
+      "Annika Wolfe"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804145+00:00"
+  },
+  {
+    "id": "19hz-37",
+    "name": "Starjunk 95",
+    "artists": [
+      "Starjunk 95"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804152+00:00"
+  },
+  {
+    "id": "19hz-38",
+    "name": "Dubvision, Azimi",
+    "artists": [
+      "Dubvision",
+      "Azimi"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804159+00:00"
+  },
+  {
+    "id": "19hz-39",
+    "name": "Smoking Embers ft. DJ Saratonin, Estrella, Azucar, Hellatallbaby, Tastemaker",
+    "artists": [
+      "Smoking Embers ft. DJ Saratonin",
+      "Estrella",
+      "Azucar",
+      "Hellatallbaby",
+      "Tastemaker"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804167+00:00"
+  },
+  {
+    "id": "19hz-40",
+    "name": "DRAKK, Jacobra b2b Cyboy, Lyssn UP",
+    "artists": [
+      "DRAKK",
+      "Jacobra",
+      "Cyboy",
+      "Lyssn UP"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804174+00:00"
+  },
+  {
+    "id": "19hz-41",
+    "name": "Two-Am: Warehouse Afters Friday",
+    "artists": [
+      "Warehouse Afters Friday"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804186+00:00"
+  },
+  {
+    "id": "19hz-42",
+    "name": "Destrukshin, Dropper, Jobi, Olly, Pocket Drama, Psyop, What",
+    "artists": [
+      "Destrukshin",
+      "Dropper",
+      "Jobi",
+      "Olly",
+      "Pocket Drama"
+    ],
+    "venue": "Lake Merritt",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804193+00:00"
+  },
+  {
+    "id": "19hz-43",
+    "name": "Embrz",
+    "artists": [
+      "Embrz"
+    ],
+    "venue": "Audio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804199+00:00"
+  },
+  {
+    "id": "19hz-44",
+    "name": "Electric Desi Day Party: Amsal, Tribahl, 5lowerrs and Lychy Jelly",
+    "artists": [
+      "Amsal",
+      "Tribahl",
+      "5lowerrs",
+      "Lychy Jelly"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804206+00:00"
+  },
+  {
+    "id": "19hz-45",
+    "name": "ASTIG: Les The DJ, DJ Utak, Joog, Trixamillion, Thow Wow, Mista B",
+    "artists": [
+      "Les The DJ",
+      "DJ Utak",
+      "Joog",
+      "Trixamillion",
+      "Thow Wow"
+    ],
+    "venue": "7th West",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804213+00:00"
+  },
+  {
+    "id": "19hz-46",
+    "name": "Oakland ART-Beat: Celebrating Big Art and Playa Magic in the Bay",
+    "artists": [
+      "Celebrating Big Art",
+      "Playa Magic in the Bay"
+    ],
+    "venue": "The Loom",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804220+00:00"
+  },
+  {
+    "id": "19hz-47",
+    "name": "Celebration Of Life For Dax Pierson",
+    "artists": [
+      "Celebration Of Life For Dax Pierson"
+    ],
+    "venue": "Gray Area",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804227+00:00"
+  },
+  {
+    "id": "19hz-48",
+    "name": "Heather's Healing Fundraiser: DYOPS, Zack Darling, Malarkey, Retrop, Massivish, Carlotus",
+    "artists": [
+      "DYOPS",
+      "Zack Darling",
+      "Malarkey",
+      "Retrop",
+      "Massivish"
+    ],
+    "venue": "Redwood Underground",
+    "city": "Santa Rosa",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804233+00:00"
+  },
+  {
+    "id": "19hz-49",
+    "name": "Hella Groove with Vinyl Honey & Boogie Gangsta",
+    "artists": [
+      "Hella Groove",
+      "Vinyl Honey",
+      "Boogie Gangsta"
+    ],
+    "venue": "Legend Has It",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804240+00:00"
+  },
+  {
+    "id": "19hz-50",
+    "name": "Bound by Sound 3.0",
+    "artists": [
+      "Bound by Sound 3.0"
+    ],
+    "venue": "Reverb",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804247+00:00"
+  },
+  {
+    "id": "19hz-51",
+    "name": "Gardenhouse: Majitope, Treetop, Quasar, Brion, POV",
+    "artists": [
+      "Majitope",
+      "Treetop",
+      "Quasar",
+      "Brion",
+      "POV"
+    ],
+    "venue": "Murio's Trophy Room",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804253+00:00"
+  },
+  {
+    "id": "19hz-52",
+    "name": "Morillo, Drmwvr & Chloe Duran",
+    "artists": [
+      "Morillo",
+      "Drmwvr",
+      "Chloe Duran"
+    ],
+    "venue": "Felton Music Hall",
+    "city": "Felton",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804260+00:00"
+  },
+  {
+    "id": "19hz-53",
+    "name": "Bass Therapy",
+    "artists": [
+      "Bass Therapy"
+    ],
+    "venue": "The Rink Studios",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804267+00:00"
+  },
+  {
+    "id": "19hz-54",
+    "name": "K+Lab, Ashez, Kimothy Leary, Amalgam",
+    "artists": [
+      "K",
+      "Lab",
+      "Ashez",
+      "Kimothy Leary",
+      "Amalgam"
+    ],
+    "venue": "The Midway Gods and Monsters",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804274+00:00"
+  },
+  {
+    "id": "19hz-55",
+    "name": "Millennial Baes: Bootie Mashup",
+    "artists": [
+      "Bootie Mashup"
+    ],
+    "venue": "Cat Club",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804280+00:00"
+  },
+  {
+    "id": "19hz-56",
+    "name": "DJ Expo-  All Vinyl",
+    "artists": [
+      "DJ Expo-  All Vinyl"
+    ],
+    "venue": "Still OG",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804287+00:00"
+  },
+  {
+    "id": "19hz-57",
+    "name": "Clb Intrncnl - B3b",
+    "artists": [
+      "Clb Intrncnl - B3b"
+    ],
+    "venue": "Mothership",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804294+00:00"
+  },
+  {
+    "id": "19hz-58",
+    "name": "Darkness We Rise Tour Kickoff: Kepik + Hidden Axis",
+    "artists": [
+      "Kepik",
+      "Hidden Axis"
+    ],
+    "venue": "Public Works Loft",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804301+00:00"
+  },
+  {
+    "id": "19hz-60",
+    "name": "Neumonic",
+    "artists": [
+      "Neumonic"
+    ],
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804314+00:00"
+  },
+  {
+    "id": "19hz-61",
+    "name": "Void 3.0: Luca Lush, Adonix, Huerta, Slayy",
+    "artists": [
+      "Luca Lush",
+      "Adonix",
+      "Huerta",
+      "Slayy"
+    ],
+    "venue": "TBA",
+    "city": "Bay Area",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804321+00:00"
+  },
+  {
+    "id": "19hz-62",
+    "name": "DIAL M, Jon AD, SOBA, M27, Nobel Filth, Keishaboy",
+    "artists": [
+      "DIAL M",
+      "Jon AD",
+      "SOBA",
+      "M27",
+      "Nobel Filth"
+    ],
+    "venue": "Underground",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804328+00:00"
+  },
+  {
+    "id": "19hz-63",
+    "name": "Jenia Tarsol, Izik, Orka, Matony, Sagmo, Drei, Astrocybr",
+    "artists": [
+      "Jenia Tarsol",
+      "Izik",
+      "Orka",
+      "Matony",
+      "Sagmo"
+    ],
+    "venue": "Madarae",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804335+00:00"
+  },
+  {
+    "id": "19hz-64",
+    "name": "ROLL 23: Rise of the Necrodancers",
+    "artists": [
+      "Rise of the Necrodancers"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804343+00:00"
+  },
+  {
+    "id": "19hz-65",
+    "name": "Summer Love w/Wally Callerio, Hotmood, Homero, John, DJ Kinki",
+    "artists": [
+      "Summer Love w/Wally Callerio",
+      "Hotmood",
+      "Homero",
+      "John",
+      "DJ Kinki"
+    ],
+    "venue": "2230 Livingston St",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804350+00:00"
+  },
+  {
+    "id": "19hz-66",
+    "name": "Electro/Magnetik: D. Gold, Marcpop, Andy Human",
+    "artists": [
+      "D. Gold",
+      "Marcpop",
+      "Andy Human"
+    ],
+    "venue": "Bar 355",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804358+00:00"
+  },
+  {
+    "id": "19hz-67",
+    "name": "Project X: 2010s Dance Party: Wockie, Salenie Beanie, Bbcarolz",
+    "artists": [
+      "2010s Dance Party: Wockie",
+      "Salenie Beanie",
+      "Bbcarolz"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804365+00:00"
+  },
+  {
+    "id": "19hz-68",
+    "name": "After Life: Starr Noir, ImpirumCrypt, Plastic Disease, Sage, Melting Girl",
+    "artists": [
+      "Starr Noir",
+      "ImpirumCrypt",
+      "Plastic Disease",
+      "Sage",
+      "Melting Girl"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804372+00:00"
+  },
+  {
+    "id": "19hz-69",
+    "name": "Darna: Lemuze, Haboob, Atang (Bw), Hansoo",
+    "artists": [
+      "Lemuze",
+      "Haboob",
+      "Atang (Bw)",
+      "Hansoo"
+    ],
+    "venue": "Audio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804380+00:00"
+  },
+  {
+    "id": "19hz-70",
+    "name": "Narciss & Mike Servito, DJ Juanny b2b Ritchrd",
+    "artists": [
+      "Narciss",
+      "Mike Servito",
+      "DJ Juanny",
+      "Ritchrd"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804387+00:00"
+  },
+  {
+    "id": "19hz-71",
+    "name": "Franck, Knives, Jaxx T",
+    "artists": [
+      "Franck",
+      "Knives",
+      "Jaxx T"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804394+00:00"
+  },
+  {
+    "id": "19hz-72",
+    "name": "Deep in Afro",
+    "artists": [
+      "Deep in Afro"
+    ],
+    "venue": "Bergerac",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804402+00:00"
+  },
+  {
+    "id": "19hz-73",
+    "name": "Hawthorn Feat. Clee + Label, Mon, Espi, Szymkowski",
+    "artists": [
+      "Hawthorn Feat. Clee",
+      "Label",
+      "Mon",
+      "Espi",
+      "Szymkowski"
+    ],
+    "venue": "Hawthorn",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804409+00:00"
+  },
+  {
+    "id": "19hz-74",
+    "name": "Sanctum III",
+    "artists": [
+      "Sanctum III"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804417+00:00"
+  },
+  {
+    "id": "19hz-75",
+    "name": "Super Boof: Stinny Stone, Futurristic, Beverly Chills, Jab, Koreaboo",
+    "artists": [
+      "Stinny Stone",
+      "Futurristic",
+      "Beverly Chills",
+      "Jab",
+      "Koreaboo"
+    ],
+    "venue": "888 Garage",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804424+00:00"
+  },
+  {
+    "id": "19hz-76",
+    "name": "Two-Am: Warehouse Afters Saturday",
+    "artists": [
+      "Warehouse Afters Saturday"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804433+00:00"
+  },
+  {
+    "id": "19hz-77",
+    "name": "Maya Jane Coles",
+    "artists": [
+      "Maya Jane Coles"
+    ],
+    "venue": "Phoenix Hotel",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804442+00:00"
+  },
+  {
+    "id": "19hz-78",
+    "name": "Mikey Lion: Open-Air Rooftop Party",
+    "artists": [
+      "Open-Air Rooftop Party"
+    ],
+    "venue": "Blanco Urban Venue",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804449+00:00"
+  },
+  {
+    "id": "19hz-80",
+    "name": "Retro Activo: Queer Latin Disco, Throwback Pop, and Freestyle w/ Brown Angel, Stanley Frank Sensation, Charles Hawthorne",
+    "artists": [
+      "Queer Latin Disco",
+      "Throwback Pop",
+      "Freestyle",
+      "Brown Angel",
+      "Stanley Frank Sensation"
+    ],
+    "venue": "El Rio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804464+00:00"
+  },
+  {
+    "id": "19hz-81",
+    "name": "Sweet Tooth : Lbxx's Green Bday",
+    "artists": [
+      "Lbxx's Green Bday"
+    ],
+    "venue": "The Stud",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804472+00:00"
+  },
+  {
+    "id": "19hz-82",
+    "name": "Space Riderz: Cecil, Coflo, Cali",
+    "artists": [
+      "Cecil",
+      "Coflo",
+      "Cali"
+    ],
+    "venue": "Mad Oak Bar \u00e6N\u00c6 Yard",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804479+00:00"
+  },
+  {
+    "id": "19hz-83",
+    "name": "Floating Points (live)",
+    "artists": [
+      "Floating Points (live)"
+    ],
+    "venue": "Fox Theater",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804486+00:00"
+  },
+  {
+    "id": "19hz-84",
+    "name": "Backroom Bass: Handz, Smthbrn, Nayan",
+    "artists": [
+      "Handz",
+      "Smthbrn",
+      "Nayan"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804494+00:00"
+  },
+  {
+    "id": "19hz-85",
+    "name": "Polish Ambassador: Dead Polish",
+    "artists": [
+      "Dead Polish"
+    ],
+    "venue": "Public Works Loft",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804501+00:00"
+  },
+  {
+    "id": "19hz-86",
+    "name": "The Music Video Party - An MTV Style Music Video Throwback Event",
+    "artists": [
+      "The Music Video Party - An MTV Style Music Video Throwback Event"
+    ],
+    "venue": "Cat Club",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804509+00:00"
+  },
+  {
+    "id": "19hz-87",
+    "name": "Interzone",
+    "artists": [
+      "Interzone"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804516+00:00"
+  },
+  {
+    "id": "19hz-88",
+    "name": "Boombox: DJ Clave & DJ Alley Oops",
+    "artists": [
+      "DJ Clave",
+      "DJ Alley Oops"
+    ],
+    "venue": "Pop's Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804524+00:00"
+  },
+  {
+    "id": "19hz-89",
+    "name": "Secret Attraction, Catherine Moan, FRTRESS, Glen",
+    "artists": [
+      "Secret Attraction",
+      "Catherine Moan",
+      "FRTRESS",
+      "Glen"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804531+00:00"
+  },
+  {
+    "id": "19hz-90",
+    "name": "Jeff Straw, Starfari, Phoon, Yango, Joey Alaniz, Sharon Buck, Shiva",
+    "artists": [
+      "Jeff Straw",
+      "Starfari",
+      "Phoon",
+      "Yango",
+      "Joey Alaniz"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804538+00:00"
+  },
+  {
+    "id": "19hz-91",
+    "name": "Stilldream Festival 25 Year",
+    "artists": [
+      "Stilldream Festival 25 Year"
+    ],
+    "venue": "Belden Town Resort & Lodge",
+    "city": "Belden",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804555+00:00"
+  },
+  {
+    "id": "19hz-92",
+    "name": "Downtown First Thursdays",
+    "artists": [
+      "Downtown First Thursdays"
+    ],
+    "venue": "Market & 2nd Street",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804563+00:00"
+  },
+  {
+    "id": "19hz-93",
+    "name": "Fcukers",
+    "artists": [
+      "Fcukers"
+    ],
+    "venue": "Rickshaw Stop",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804571+00:00"
+  },
+  {
+    "id": "19hz-94",
+    "name": "Carl w/ People, Mystic Commandos, Mitchell Brown, Matias x Shatter",
+    "artists": [
+      "Carl",
+      "People",
+      "Mystic Commandos",
+      "Mitchell Brown",
+      "Matias x Shatter"
+    ],
+    "venue": "Peacock Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804578+00:00"
+  },
+  {
+    "id": "19hz-95",
+    "name": "Pandamonium| Downtown First Thursday Afterparty",
+    "artists": [
+      "Pandamonium| Downtown First Thursday Afterparty"
+    ],
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804585+00:00"
+  },
+  {
+    "id": "19hz-96",
+    "name": "Two Percent",
+    "artists": [
+      "Two Percent"
+    ],
+    "venue": "Reunion Underground",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804593+00:00"
+  },
+  {
+    "id": "19hz-97",
+    "name": "Inner Circle",
+    "artists": [
+      "Inner Circle"
+    ],
+    "venue": "White Rabbit",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804600+00:00"
+  },
+  {
+    "id": "19hz-98",
+    "name": "A Tribute To: Latin Indie Disco w/The Barbary Ghost",
+    "artists": [
+      "Latin Indie Disco w/The Barbary Ghost"
+    ],
+    "venue": "Q Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804608+00:00"
+  },
+  {
+    "id": "19hz-99",
+    "name": "Connect: Palette Ft Hannah Monica",
+    "artists": [
+      "Palette Ft Hannah Monica"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804615+00:00"
+  },
+  {
+    "id": "19hz-100",
+    "name": "Gravedgr, SNAQ, Egodeath, Milla",
+    "artists": [
+      "Gravedgr",
+      "SNAQ",
+      "Egodeath",
+      "Milla"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804623+00:00"
+  },
+  {
+    "id": "19hz-101",
+    "name": "Triggered B2B2B2B2B2B2B2B: Tony Omfg B2B Jeaux Wtf, Baby Daddy (Mama San B2B Arktoi), Rush Hour (Ianchng B2B Black Pope), Giovanni Sainz B2B Jonny Canas",
+    "artists": [
+      "Tony Omfg",
+      "Jeaux Wtf",
+      "Baby Daddy (Mama San",
+      "Arktoi)",
+      "Rush Hour (Ianchng"
+    ],
+    "venue": "The Cafe",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804630+00:00"
+  },
+  {
+    "id": "19hz-102",
+    "name": "Flight Mode",
+    "artists": [
+      "Flight Mode"
+    ],
+    "venue": "Starline Social Club",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804637+00:00"
+  },
+  {
+    "id": "19hz-103",
+    "name": "Outside Lands",
+    "artists": [
+      "Outside Lands"
+    ],
+    "venue": "Golden Gate Park",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804644+00:00"
+  },
+  {
+    "id": "19hz-104",
+    "name": "Brass Tax Happy Hour Benefit w/ Home Grown",
+    "artists": [
+      "Brass Tax Happy Hour Benefit",
+      "Home Grown"
+    ],
+    "venue": "El Rio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804652+00:00"
+  },
+  {
+    "id": "19hz-105",
+    "name": "Monster High Vs Bratz Rave and Fashion Show",
+    "artists": [
+      "Monster High Vs Bratz Rave",
+      "Fashion Show"
+    ],
+    "venue": "Oakland Secret",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804659+00:00"
+  },
+  {
+    "id": "19hz-106",
+    "name": "Satin Jackets + Meikee Magnetic - The Ritz",
+    "artists": [
+      "Satin Jackets",
+      "Meikee Magnetic - The Ritz"
+    ],
+    "venue": "The Ritz",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804667+00:00"
+  },
+  {
+    "id": "19hz-107",
+    "name": "Stratus 002: Purelink & Daria Lourd (Bored Lord), DJ CZ, llloyd",
+    "artists": [
+      "Purelink",
+      "Daria Lourd (Bored Lord)",
+      "DJ CZ",
+      "llloyd"
+    ],
+    "venue": "Gray Area",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804674+00:00"
+  },
+  {
+    "id": "19hz-108",
+    "name": "Great Vibes: DVSD, Great, &on, Kat Daddy",
+    "artists": [
+      "DVSD",
+      "Great",
+      "on",
+      "Kat Daddy"
+    ],
+    "venue": "Flagship Taproom",
+    "city": "Santa Rosa",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804681+00:00"
+  },
+  {
+    "id": "19hz-109",
+    "name": "Kinetic - History Of Industrial Night",
+    "artists": [
+      "Kinetic - History Of Industrial Night"
+    ],
+    "venue": "705 Lounge",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804688+00:00"
+  },
+  {
+    "id": "19hz-110",
+    "name": "Melodies of Love",
+    "artists": [
+      "Melodies of Love"
+    ],
+    "venue": "Thee Stork Club",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804694+00:00"
+  },
+  {
+    "id": "19hz-111",
+    "name": "5 Years Of No Bias: Bored Lord, Soeneido b2b Soulox, VARSHA, ray reck, rental vhs",
+    "artists": [
+      "Bored Lord",
+      "Soeneido",
+      "Soulox",
+      "VARSHA",
+      "ray reck"
+    ],
+    "venue": "Underground",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804701+00:00"
+  },
+  {
+    "id": "19hz-112",
+    "name": "Fake and Gay",
+    "artists": [
+      "Fake",
+      "Gay"
+    ],
+    "venue": "The Stud",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804708+00:00"
+  },
+  {
+    "id": "19hz-113",
+    "name": "House Hotliine: CHANGO, SKNIBLK",
+    "artists": [
+      "CHANGO",
+      "SKNIBLK"
+    ],
+    "venue": "Huacana Night Club",
+    "city": "Tracy",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804715+00:00"
+  },
+  {
+    "id": "19hz-114",
+    "name": "Now That's What I Call Italo Disco Party Ft. Tiger & Woods",
+    "artists": [
+      "Now That's What I Call Italo Disco Party Ft. Tiger",
+      "Woods"
+    ],
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804721+00:00"
+  },
+  {
+    "id": "19hz-115",
+    "name": "Runs Deep Presents Outside Lands Afters",
+    "artists": [
+      "Runs Deep Presents Outside Lands Afters"
+    ],
+    "venue": "O'Reilly's",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804728+00:00"
+  },
+  {
+    "id": "19hz-116",
+    "name": "Santiago Garcia",
+    "artists": [
+      "Santiago Garcia"
+    ],
+    "venue": "Madarae",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804734+00:00"
+  },
+  {
+    "id": "19hz-117",
+    "name": "Terry Hunter's Bday Party w/David Harness, Nina Sol, Patrick Wilson",
+    "artists": [
+      "Terry Hunter's Bday Party w/David Harness",
+      "Nina Sol",
+      "Patrick Wilson"
+    ],
+    "venue": "1544 Broadway",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804741+00:00"
+  },
+  {
+    "id": "19hz-118",
+    "name": "Malice at the Palace: Dakuya, Twodirtyrue, Uni, Barl, Mannat",
+    "artists": [
+      "Dakuya",
+      "Twodirtyrue",
+      "Uni",
+      "Barl",
+      "Mannat"
+    ],
+    "venue": "Redlight Lounge",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804748+00:00"
+  },
+  {
+    "id": "19hz-119",
+    "name": "Unofficial Outside Lands Party: Snakdaddy, Blk&Wht, DJ Kinki, DJred Panda",
+    "artists": [
+      "Snakdaddy",
+      "Blk",
+      "Wht",
+      "DJ Kinki",
+      "DJred Panda"
+    ],
+    "venue": "Decodance",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804758+00:00"
+  },
+  {
+    "id": "19hz-120",
+    "name": "Dale Duro: Latin & Global Sounds w/Guapi, Baysik, Murcutian, Z Mo, Andy",
+    "artists": [
+      "Latin",
+      "Global Sounds w/Guapi",
+      "Baysik",
+      "Murcutian",
+      "Z Mo"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804767+00:00"
+  },
+  {
+    "id": "19hz-121",
+    "name": "Mz Worthy, Just Gregor",
+    "artists": [
+      "Mz Worthy",
+      "Just Gregor"
+    ],
+    "venue": "Oasis",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804777+00:00"
+  },
+  {
+    "id": "19hz-122",
+    "name": "SNBRN",
+    "artists": [
+      "SNBRN"
+    ],
+    "venue": "Audio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804787+00:00"
+  },
+  {
+    "id": "19hz-123",
+    "name": "Walker & Royce",
+    "artists": [
+      "Walker",
+      "Royce"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804796+00:00"
+  },
+  {
+    "id": "19hz-124",
+    "name": "ARMNHMR Presents Passport",
+    "artists": [
+      "ARMNHMR Presents Passport"
+    ],
+    "venue": "The Great Northern",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804805+00:00"
+  },
+  {
+    "id": "19hz-125",
+    "name": "Jus Dance w/ Mr. V",
+    "artists": [
+      "Jus Dance",
+      "Mr. V"
+    ],
+    "venue": "Cardiff & Cocktails",
+    "city": "Campbell",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804814+00:00"
+  },
+  {
+    "id": "19hz-126",
+    "name": "Ownboss",
+    "artists": [
+      "Ownboss"
+    ],
+    "venue": "Pure Nightclub",
+    "city": "Sunnyvale",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804820+00:00"
+  },
+  {
+    "id": "19hz-127",
+    "name": "Shay De Castro, Mac Vaughn, Dirac B2B Nicole Cayenne, Brandon Oliver B2B Enjii, Ahuff, Almas B2B Anderson Bourne, Styleus",
+    "artists": [
+      "Shay De Castro",
+      "Mac Vaughn",
+      "Dirac",
+      "Nicole Cayenne",
+      "Brandon Oliver"
+    ],
+    "venue": "Reverb",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804827+00:00"
+  },
+  {
+    "id": "19hz-128",
+    "name": "Thundercat",
+    "artists": [
+      "Thundercat"
+    ],
+    "venue": "The Independent",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804834+00:00"
+  },
+  {
+    "id": "19hz-129",
+    "name": "Tequila Geeks & Freaks: LA To The Bay Edition w/ Boog Peso + Iamjayrock + DJ J12",
+    "artists": [
+      "LA To The Bay Edition",
+      "Boog Peso",
+      "Iamjayrock",
+      "DJ J12"
+    ],
+    "venue": "Crybaby",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804841+00:00"
+  },
+  {
+    "id": "19hz-130",
+    "name": "Notion",
+    "artists": [
+      "Notion"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804848+00:00"
+  },
+  {
+    "id": "19hz-131",
+    "name": "Afterlands: Lomo Libre's Outside Lands After Party w/ Mikewoo, J Dirra, LeStitch, Ivancito",
+    "artists": [
+      "Lomo Libre's Outside Lands After Party",
+      "Mikewoo",
+      "J Dirra",
+      "LeStitch",
+      "Ivancito"
+    ],
+    "venue": "Lomo Libre",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804854+00:00"
+  },
+  {
+    "id": "19hz-132",
+    "name": "Bassment SF: Maneki, Halfway through Omega b2b Ghouls, Re!gn",
+    "artists": [
+      "Maneki",
+      "Halfway through Omega",
+      "Ghouls",
+      "Re!gn"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804862+00:00"
+  },
+  {
+    "id": "19hz-133",
+    "name": "Dcal X Neco (Subspace001)",
+    "artists": [
+      "Dcal X Neco (Subspace001)"
+    ],
+    "venue": "Bergerac",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804868+00:00"
+  },
+  {
+    "id": "19hz-134",
+    "name": "Hawthorn Feat. K-Razor + Bonaparte Room Collective",
+    "artists": [
+      "Hawthorn Feat. K-Razor",
+      "Bonaparte Room Collective"
+    ],
+    "venue": "Hawthorn",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804875+00:00"
+  },
+  {
+    "id": "19hz-135",
+    "name": "Reload w/ Grafix",
+    "artists": [
+      "Reload",
+      "Grafix"
+    ],
+    "venue": "Temple Nightclub",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804882+00:00"
+  },
+  {
+    "id": "19hz-136",
+    "name": "Genix",
+    "artists": [
+      "Genix"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804888+00:00"
+  },
+  {
+    "id": "19hz-137",
+    "name": "Squish: Juliana Huxtable, Nene H, Kudeki, DYLUSION, Sholim Eso, Freeman 713 b2b Brick, dogtooth, Lavender Persuasion",
+    "artists": [
+      "Juliana Huxtable",
+      "Nene H",
+      "Kudeki",
+      "DYLUSION",
+      "Sholim Eso"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804895+00:00"
+  },
+  {
+    "id": "19hz-139",
+    "name": "Biofeedback Music: Your Heart As A Drum Machine and Sweat As A Melody",
+    "artists": [
+      "Your Heart As A Drum Machine",
+      "Sweat As A Melody"
+    ],
+    "venue": "Gray Area",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804910+00:00"
+  },
+  {
+    "id": "19hz-140",
+    "name": "Tide Swing On The Pier w/ DJ Kerry, Laith, Daizz, Wyllie, Erik Vehmeyer (Rik Vinegar)",
+    "artists": [
+      "Tide Swing On The Pier",
+      "DJ Kerry",
+      "Laith",
+      "Daizz",
+      "Wyllie"
+    ],
+    "venue": "Humble Sea Beer Garden On The Wharf",
+    "city": "Santa Cruz",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804917+00:00"
+  },
+  {
+    "id": "19hz-141",
+    "name": "Bloom In Motion",
+    "artists": [
+      "Bloom In Motion"
+    ],
+    "venue": "4251 MacArthur Blvd",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804925+00:00"
+  },
+  {
+    "id": "19hz-142",
+    "name": "Program: Rooftop Day Party w/erika fka b0nitababy, sfcowboy, moth",
+    "artists": [
+      "Rooftop Day Party w/erika fka b0nitababy",
+      "sfcowboy",
+      "moth"
+    ],
+    "venue": "The Hibernia Bank Vault",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804932+00:00"
+  },
+  {
+    "id": "19hz-143",
+    "name": "Night Sky: Amelia, Wlferal, Ghostcat, Ghostark, Frank Nitty, The Arkivist, Olrazzle dazzlee",
+    "artists": [
+      "Amelia",
+      "Wlferal",
+      "Ghostcat",
+      "Ghostark",
+      "Frank Nitty"
+    ],
+    "venue": "Buzzworks",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804939+00:00"
+  },
+  {
+    "id": "19hz-144",
+    "name": "Boombox Cartel, Strobez b2b SPORTMODE, Lizdek",
+    "artists": [
+      "Boombox Cartel",
+      "Strobez",
+      "SPORTMODE",
+      "Lizdek"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804947+00:00"
+  },
+  {
+    "id": "19hz-146",
+    "name": "The Backwoods: Ednx, Kinda & Husqvarnette, Froppi, Crosmelodies & Emytnw0rb, Plutonium, Wokeupmck",
+    "artists": [
+      "Ednx",
+      "Kinda",
+      "Husqvarnette",
+      "Froppi",
+      "Crosmelodies"
+    ],
+    "venue": "TBA",
+    "city": "Bay Area",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804961+00:00"
+  },
+  {
+    "id": "19hz-147",
+    "name": "Yoi Toki Ft. Yung Bae",
+    "artists": [
+      "Yoi Toki Ft. Yung Bae"
+    ],
+    "venue": "The Ritz",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804968+00:00"
+  },
+  {
+    "id": "19hz-148",
+    "name": "Five Finger Disco: Two-Year Anniversary w/ Charles Hawthorne & DJ 80085 | A Tribute to the Disco Diva!",
+    "artists": [
+      "Two-Year Anniversary",
+      "Charles Hawthorne",
+      "DJ 80085 | A Tribute to the Disco Diva!"
+    ],
+    "venue": "White Horse Inn",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804976+00:00"
+  },
+  {
+    "id": "19hz-149",
+    "name": "Techno Therapy: HBB, Miss Crafty, Ta0, Ashlie Crystal, Oshn",
+    "artists": [
+      "HBB",
+      "Miss Crafty",
+      "Ta0",
+      "Ashlie Crystal",
+      "Oshn"
+    ],
+    "venue": "Underground",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804983+00:00"
+  },
+  {
+    "id": "19hz-150",
+    "name": "Unofficial Outside Lands after Party: Amal, Bastiengoat, Nedaj, Ritchrd",
+    "artists": [
+      "Amal",
+      "Bastiengoat",
+      "Nedaj",
+      "Ritchrd"
+    ],
+    "venue": "9th Street Social Club",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804991+00:00"
+  },
+  {
+    "id": "19hz-151",
+    "name": "VIBE J + Friends",
+    "artists": [
+      "VIBE J",
+      "Friends"
+    ],
+    "venue": "Bergerac",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.804998+00:00"
+  },
+  {
+    "id": "19hz-152",
+    "name": "Fear & Loathing in San Francisco: Braydon Terzo, Zookey, Midtwn, Xander Hayden, Aria Saberi",
+    "artists": [
+      "Braydon Terzo",
+      "Zookey",
+      "Midtwn",
+      "Xander Hayden",
+      "Aria Saberi"
+    ],
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805005+00:00"
+  },
+  {
+    "id": "19hz-153",
+    "name": "Submerged w/ Wonkywilla, Austeria, Amalgam",
+    "artists": [
+      "Submerged",
+      "Wonkywilla",
+      "Austeria",
+      "Amalgam"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805013+00:00"
+  },
+  {
+    "id": "19hz-154",
+    "name": "Blond:Ish",
+    "artists": [
+      "Ish"
+    ],
+    "venue": "The Independent",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805020+00:00"
+  },
+  {
+    "id": "19hz-155",
+    "name": "Dombresky",
+    "artists": [
+      "Dombresky"
+    ],
+    "venue": "The Great Northern",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805028+00:00"
+  },
+  {
+    "id": "19hz-156",
+    "name": "Afterlands",
+    "artists": [
+      "Afterlands"
+    ],
+    "venue": "419 10th St",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805035+00:00"
+  },
+  {
+    "id": "19hz-157",
+    "name": "Afterlands: Lomo Libre's Outside Lands After Party w/ Tyler Ross",
+    "artists": [
+      "Lomo Libre's Outside Lands After Party",
+      "Tyler Ross"
+    ],
+    "venue": "Lomo Libre",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805051+00:00"
+  },
+  {
+    "id": "19hz-158",
+    "name": "Hawthorn Feat. Mackswell + Bonaparte Room Collective",
+    "artists": [
+      "Hawthorn Feat. Mackswell",
+      "Bonaparte Room Collective"
+    ],
+    "venue": "Hawthorn",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805059+00:00"
+  },
+  {
+    "id": "19hz-159",
+    "name": "Skye, Nova, SOL, Ela Mental, Arktoi, Dopey Dana",
+    "artists": [
+      "Skye",
+      "Nova",
+      "SOL",
+      "Ela Mental",
+      "Arktoi"
+    ],
+    "venue": "Reverb",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805066+00:00"
+  },
+  {
+    "id": "19hz-160",
+    "name": "Dad Aug ';25 - Steve Taylor & Faster Kill Faster",
+    "artists": [
+      "Dad Aug ';25 - Steve Taylor",
+      "Faster Kill Faster"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805073+00:00"
+  },
+  {
+    "id": "19hz-161",
+    "name": "Gene Farris, Ron Reeser, Cassie Vega",
+    "artists": [
+      "Gene Farris",
+      "Ron Reeser",
+      "Cassie Vega"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805081+00:00"
+  },
+  {
+    "id": "19hz-163",
+    "name": "Black Coffee",
+    "artists": [
+      "Black Coffee"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805095+00:00"
+  },
+  {
+    "id": "19hz-164",
+    "name": "Afterlands: Lomo Libre's Outside Lands After Party w/ LeStitch",
+    "artists": [
+      "Lomo Libre's Outside Lands After Party",
+      "LeStitch"
+    ],
+    "venue": "Lomo Libre",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805103+00:00"
+  },
+  {
+    "id": "19hz-166",
+    "name": "Wub Wednesday: Ryan Lincoln, Joey Allioti, Papa Journ, 3Series",
+    "artists": [
+      "Ryan Lincoln",
+      "Joey Allioti",
+      "Papa Journ",
+      "3Series"
+    ],
+    "venue": "MOTIV",
+    "city": "Santa Cruz",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805118+00:00"
+  },
+  {
+    "id": "19hz-167",
+    "name": "Italo Frisco: No'Ski, Nino Msk",
+    "artists": [
+      "No'Ski",
+      "Nino Msk"
+    ],
+    "venue": "Madrone Art Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805125+00:00"
+  },
+  {
+    "id": "19hz-168",
+    "name": "Santa Cruz DJ Sessions: Denver Drake, Katnip, Lucho, Bumbl1c!ous, Redstickman, Anthony Zmoda",
+    "artists": [
+      "Denver Drake",
+      "Katnip",
+      "Lucho",
+      "Bumbl1c!ous",
+      "Redstickman"
+    ],
+    "venue": "Abbott Square Market",
+    "city": "Santa Cruz",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805132+00:00"
+  },
+  {
+    "id": "19hz-169",
+    "name": "Groove Outpost: Jeff Straw, Major Trouble, Black Panda, Nisene",
+    "artists": [
+      "Jeff Straw",
+      "Major Trouble",
+      "Black Panda",
+      "Nisene"
+    ],
+    "venue": "Public Works Loft",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805140+00:00"
+  },
+  {
+    "id": "19hz-170",
+    "name": "On The Catwalk w/DJ Roby",
+    "artists": [
+      "On The Catwalk w/DJ Roby"
+    ],
+    "venue": "The Riptide",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805147+00:00"
+  },
+  {
+    "id": "19hz-172",
+    "name": "Summer Haus: Cherry Lee, Jayr, Jaylizza, Maxx'd Out, Yo Isaac",
+    "artists": [
+      "Cherry Lee",
+      "Jayr",
+      "Jaylizza",
+      "Maxx'd Out",
+      "Yo Isaac"
+    ],
+    "venue": "TBA",
+    "city": "Fresno",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805162+00:00"
+  },
+  {
+    "id": "19hz-173",
+    "name": "Sina Bathaie",
+    "artists": [
+      "Sina Bathaie"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805169+00:00"
+  },
+  {
+    "id": "19hz-174",
+    "name": "STRFKR",
+    "artists": [
+      "STRFKR"
+    ],
+    "venue": "Fox Theater",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805176+00:00"
+  },
+  {
+    "id": "19hz-175",
+    "name": "Back Room Rave: Dances, Chryptic, Quinn, Ryandabs",
+    "artists": [
+      "Dances",
+      "Chryptic",
+      "Quinn",
+      "Ryandabs"
+    ],
+    "venue": "Guildhouse Back Room",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805183+00:00"
+  },
+  {
+    "id": "19hz-176",
+    "name": "A Hundred Drums, Veil, Vyhara, Miss Iggy",
+    "artists": [
+      "A Hundred Drums",
+      "Veil",
+      "Vyhara",
+      "Miss Iggy"
+    ],
+    "venue": "The Midway Terrace",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805190+00:00"
+  },
+  {
+    "id": "19hz-177",
+    "name": "Live In The Atrium: In The Round Sessions with DJ SARDINE",
+    "artists": [
+      "In The Round Sessions",
+      "DJ SARDINE"
+    ],
+    "venue": "The Catalyst",
+    "city": "Santa Cruz",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805196+00:00"
+  },
+  {
+    "id": "19hz-178",
+    "name": "Shrek Rave",
+    "artists": [
+      "Shrek Rave"
+    ],
+    "venue": "The Catalyst",
+    "city": "Santa Cruz",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805203+00:00"
+  },
+  {
+    "id": "19hz-179",
+    "name": "Till Death Goth Night Out",
+    "artists": [
+      "Till Death Goth Night Out"
+    ],
+    "venue": "Goldfield Downtown",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805210+00:00"
+  },
+  {
+    "id": "19hz-180",
+    "name": "2000s Rave",
+    "artists": [
+      "2000s Rave"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805217+00:00"
+  },
+  {
+    "id": "19hz-181",
+    "name": "The Drama: Snaq, _.unending, Cloud Blade, Oupsi",
+    "artists": [
+      "Snaq",
+      "_.unending",
+      "Cloud Blade",
+      "Oupsi"
+    ],
+    "venue": "The Shop",
+    "city": "Santa Rosa",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805224+00:00"
+  },
+  {
+    "id": "19hz-182",
+    "name": "SJ, Anubis, Chrispynoy, Club Antsy, Olrazzledazzlee, Dvality Takeover: EgoDeath, Endx, DJw4x, Jystdoe, Spectral Murda",
+    "artists": [
+      "EgoDeath",
+      "Endx",
+      "DJw4x",
+      "Jystdoe",
+      "Spectral Murda"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805231+00:00"
+  },
+  {
+    "id": "19hz-183",
+    "name": "Acid August Feat. Shaun J. Wright",
+    "artists": [
+      "Acid August Feat. Shaun J. Wright"
+    ],
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805237+00:00"
+  },
+  {
+    "id": "19hz-184",
+    "name": "DJ Rap",
+    "artists": [
+      "DJ Rap"
+    ],
+    "venue": "Phoenix Hotel",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805244+00:00"
+  },
+  {
+    "id": "19hz-185",
+    "name": "Dress Rehearsal: Chrissy Please, Take Owt the Trash, Decibel, Wild Bill, Jetway, Snax, Cherry on Top",
+    "artists": [
+      "Chrissy Please",
+      "Take Owt the Trash",
+      "Decibel",
+      "Wild Bill",
+      "Jetway"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805251+00:00"
+  },
+  {
+    "id": "19hz-186",
+    "name": "Spark: Aztekface, Frijol, Mikle, Pistola, Prinsesa, Techedelic, Yankee",
+    "artists": [
+      "Aztekface",
+      "Frijol",
+      "Mikle",
+      "Pistola",
+      "Prinsesa"
+    ],
+    "venue": "Club Fuego",
+    "city": "Sunnyvale",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805257+00:00"
+  },
+  {
+    "id": "19hz-187",
+    "name": "Supertape Recordings Launch Party+Release Party: Greg Eversoul, DJ M3, HIDRA, Duserock, Mr.Matias",
+    "artists": [
+      "Greg Eversoul",
+      "DJ M3",
+      "HIDRA",
+      "Duserock",
+      "Mr.Matias"
+    ],
+    "venue": "Underground",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805264+00:00"
+  },
+  {
+    "id": "19hz-188",
+    "name": "Rafael",
+    "artists": [
+      "Rafael"
+    ],
+    "venue": "Madarae",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805271+00:00"
+  },
+  {
+    "id": "19hz-189",
+    "name": "Braket X Age Of Sin: Mina Mills, Janus Rose",
+    "artists": [
+      "Mina Mills",
+      "Janus Rose"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805277+00:00"
+  },
+  {
+    "id": "19hz-190",
+    "name": "DJ Stingray 313 & Tsvi",
+    "artists": [
+      "DJ Stingray 313",
+      "Tsvi"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805284+00:00"
+  },
+  {
+    "id": "19hz-191",
+    "name": "House Head ft Case Of The Mondays",
+    "artists": [
+      "House Head ft Case Of The Mondays"
+    ],
+    "venue": "Bergerac",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805291+00:00"
+  },
+  {
+    "id": "19hz-192",
+    "name": "Sorry For Party Rocking",
+    "artists": [
+      "Sorry For Party Rocking"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805297+00:00"
+  },
+  {
+    "id": "19hz-193",
+    "name": "Pippi Ciez, VIP, Feld, MD",
+    "artists": [
+      "Pippi Ciez",
+      "VIP",
+      "Feld",
+      "MD"
+    ],
+    "venue": "Audio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805304+00:00"
+  },
+  {
+    "id": "19hz-194",
+    "name": "DJ Peach",
+    "artists": [
+      "DJ Peach"
+    ],
+    "venue": "Pure Nightclub",
+    "city": "Sunnyvale",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805311+00:00"
+  },
+  {
+    "id": "19hz-196",
+    "name": "Hawthorn w/ Special Guest T.B.A + Contact Records Collective",
+    "artists": [
+      "Hawthorn",
+      "Special Guest T.B.A",
+      "Contact Records Collective"
+    ],
+    "venue": "Hawthorn",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805324+00:00"
+  },
+  {
+    "id": "19hz-197",
+    "name": "Marsh",
+    "artists": [
+      "Marsh"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805333+00:00"
+  },
+  {
+    "id": "19hz-198",
+    "name": "Sam Feldt",
+    "artists": [
+      "Sam Feldt"
+    ],
+    "venue": "Temple Nightclub",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805340+00:00"
+  },
+  {
+    "id": "19hz-199",
+    "name": "Steppin' To The Am: DeSwami, Jdot, Neekmilly, ryl3r",
+    "artists": [
+      "DeSwami",
+      "Jdot",
+      "Neekmilly",
+      "ryl3r"
+    ],
+    "venue": "Zhuzh",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805347+00:00"
+  },
+  {
+    "id": "19hz-200",
+    "name": "Yung Singh",
+    "artists": [
+      "Yung Singh"
+    ],
+    "venue": "Club Six",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805354+00:00"
+  },
+  {
+    "id": "19hz-201",
+    "name": "Club De Combat",
+    "artists": [
+      "Club De Combat"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805362+00:00"
+  },
+  {
+    "id": "19hz-203",
+    "name": "Bass Brunch: Artifakts, SortofVague, E.Live, MH The Verb, Blanck, Kyra Collective",
+    "artists": [
+      "Artifakts",
+      "SortofVague",
+      "E.Live",
+      "MH The Verb",
+      "Blanck"
+    ],
+    "venue": "Public Works Outdoor",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805376+00:00"
+  },
+  {
+    "id": "19hz-204",
+    "name": "Nora En Pure",
+    "artists": [
+      "Nora En Pure"
+    ],
+    "venue": "Gold Bar Whiskey Distillery Treasure Island",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805384+00:00"
+  },
+  {
+    "id": "19hz-205",
+    "name": "Noizu",
+    "artists": [
+      "Noizu"
+    ],
+    "venue": "620 Jones",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805391+00:00"
+  },
+  {
+    "id": "19hz-206",
+    "name": "Organic Poolside: DJ Sneak, Doc Martin, Mark Farina, DJ Dan, Jeno, Markie, Tony, Heather, Besos, Mario Dubbz, Dawn of Sound, Colibri, Hector Cardenas",
+    "artists": [
+      "DJ Sneak",
+      "Doc Martin",
+      "Mark Farina",
+      "DJ Dan",
+      "Jeno"
+    ],
+    "venue": "Phoenix Hotel",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805398+00:00"
+  },
+  {
+    "id": "19hz-207",
+    "name": "Hear + There: Rooftop w/ Pedro Borlado, Jackson Walker B2B DJ Friend, PNG",
+    "artists": [
+      "Rooftop",
+      "Pedro Borlado",
+      "Jackson Walker",
+      "DJ Friend",
+      "PNG"
+    ],
+    "venue": "The Hibernia Bank Vault",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805405+00:00"
+  },
+  {
+    "id": "19hz-208",
+    "name": "Back2Basics Renegade Sound",
+    "artists": [
+      "Back2Basics Renegade Sound"
+    ],
+    "venue": "TBA",
+    "city": "Bay Area",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805413+00:00"
+  },
+  {
+    "id": "19hz-209",
+    "name": "Tom Hall: Trip Computer Album Launch w/ R Beny, Testu, Amma Ateria, Sharkiface",
+    "artists": [
+      "Trip Computer Album Launch",
+      "R Beny",
+      "Testu",
+      "Amma Ateria",
+      "Sharkiface"
+    ],
+    "venue": "Gray Area",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805420+00:00"
+  },
+  {
+    "id": "19hz-210",
+    "name": "Aniclover: naePi-Yo, Ranasol, anoueo, Synthion, Similar Outskirts, AniClover Sound Team, Asid -b2b- EggZen, Piroko Project, Spiritsnare feat. Trademark",
+    "artists": [
+      "naePi-Yo",
+      "Ranasol",
+      "anoueo",
+      "Synthion",
+      "Similar Outskirts"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805428+00:00"
+  },
+  {
+    "id": "19hz-211",
+    "name": "Zanzibar: Will Evans, Soosh!, Miss Organic, Starrza, Full Crate",
+    "artists": [
+      "Will Evans",
+      "Soosh!",
+      "Miss Organic",
+      "Starrza",
+      "Full Crate"
+    ],
+    "venue": "The Rink Studios",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805435+00:00"
+  },
+  {
+    "id": "19hz-212",
+    "name": "Bass Brunch After Party:  Twombmates | .Wav | Amalgam |Hot Topic Associates",
+    "artists": [
+      "Twombmates | .Wav | Amalgam |Hot Topic Associates"
+    ],
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805442+00:00"
+  },
+  {
+    "id": "19hz-213",
+    "name": "Unofficial Galaxycon Afterparty: Galactic Terror Ft. Pixel Terror & Pals",
+    "artists": [
+      "Galactic Terror Ft. Pixel Terror",
+      "Pals"
+    ],
+    "venue": "Guildhouse",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805450+00:00"
+  },
+  {
+    "id": "19hz-214",
+    "name": "Anime Rave",
+    "artists": [
+      "Anime Rave"
+    ],
+    "venue": "The Ritz",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805457+00:00"
+  },
+  {
+    "id": "19hz-215",
+    "name": "Infected Mushroom (hybrid live), Blastoyz",
+    "artists": [
+      "Infected Mushroom (hybrid live)",
+      "Blastoyz"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805464+00:00"
+  },
+  {
+    "id": "19hz-216",
+    "name": "Nu Tekno Presents Chinatown After Dark",
+    "artists": [
+      "Nu Tekno Presents Chinatown After Dark"
+    ],
+    "venue": "Mr. Mahjong's",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805472+00:00"
+  },
+  {
+    "id": "19hz-217",
+    "name": "Video Game Rave",
+    "artists": [
+      "Video Game Rave"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805479+00:00"
+  },
+  {
+    "id": "19hz-218",
+    "name": "Danny Verde + Alyssa Hunter",
+    "artists": [
+      "Danny Verde",
+      "Alyssa Hunter"
+    ],
+    "venue": "Beaux",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805486+00:00"
+  },
+  {
+    "id": "19hz-219",
+    "name": "Ground Zero Industrial",
+    "artists": [
+      "Ground Zero Industrial"
+    ],
+    "venue": "Space Lounge",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805493+00:00"
+  },
+  {
+    "id": "19hz-220",
+    "name": "Lotek: Flobama, Mars Kasei, Queermom, Soeneido",
+    "artists": [
+      "Flobama",
+      "Mars Kasei",
+      "Queermom",
+      "Soeneido"
+    ],
+    "venue": "Underground",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805501+00:00"
+  },
+  {
+    "id": "19hz-221",
+    "name": "Noizu, Hills, N2n, Amprs&nd",
+    "artists": [
+      "Noizu",
+      "Hills",
+      "N2n",
+      "Amprs",
+      "nd"
+    ],
+    "venue": "Public Works Loft",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805508+00:00"
+  },
+  {
+    "id": "19hz-222",
+    "name": "Program: Introspekt",
+    "artists": [
+      "Introspekt"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805515+00:00"
+  },
+  {
+    "id": "19hz-223",
+    "name": "Tronic Showcase Ft. Christian Smith & Drunken Kong",
+    "artists": [
+      "Tronic Showcase Ft. Christian Smith",
+      "Drunken Kong"
+    ],
+    "venue": "888 Garage",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805522+00:00"
+  },
+  {
+    "id": "19hz-224",
+    "name": "Peace Control",
+    "artists": [
+      "Peace Control"
+    ],
+    "venue": "Madarae",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805530+00:00"
+  },
+  {
+    "id": "19hz-225",
+    "name": "Alleycvt",
+    "artists": [
+      "Alleycvt"
+    ],
+    "venue": "Pure Nightclub",
+    "city": "Sunnyvale",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805537+00:00"
+  },
+  {
+    "id": "19hz-226",
+    "name": "Facu Baez",
+    "artists": [
+      "Facu Baez"
+    ],
+    "venue": "Reverb",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805544+00:00"
+  },
+  {
+    "id": "19hz-227",
+    "name": "Afrobashment",
+    "artists": [
+      "Afrobashment"
+    ],
+    "venue": "Crybaby",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805551+00:00"
+  },
+  {
+    "id": "19hz-228",
+    "name": "Hawthorn Feat. Matt Meyer & Special Guest + Velvet Crown DJ Collective",
+    "artists": [
+      "Hawthorn Feat. Matt Meyer",
+      "Special Guest",
+      "Velvet Crown DJ Collective"
+    ],
+    "venue": "Hawthorn",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805558+00:00"
+  },
+  {
+    "id": "19hz-229",
+    "name": "One More Time - A Tribute To Daft Punk",
+    "artists": [
+      "One More Time - A Tribute To Daft Punk"
+    ],
+    "venue": "Temple",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805566+00:00"
+  },
+  {
+    "id": "19hz-230",
+    "name": "Jungle Party: Trox, Adagio, SoulRebelSound_, TripleOverHead, Mf_Mama, Bento",
+    "artists": [
+      "Trox",
+      "Adagio",
+      "SoulRebelSound_",
+      "TripleOverHead",
+      "Mf_Mama"
+    ],
+    "venue": "The Shop",
+    "city": "Santa Rosa",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805573+00:00"
+  },
+  {
+    "id": "19hz-231",
+    "name": "Wehbba, Larissa Porto, Ego Death",
+    "artists": [
+      "Wehbba",
+      "Larissa Porto",
+      "Ego Death"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805580+00:00"
+  },
+  {
+    "id": "19hz-232",
+    "name": "Electroluxx",
+    "artists": [
+      "Electroluxx"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805587+00:00"
+  },
+  {
+    "id": "19hz-234",
+    "name": "Daytime Realness",
+    "artists": [
+      "Daytime Realness"
+    ],
+    "venue": "El Rio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805602+00:00"
+  },
+  {
+    "id": "19hz-235",
+    "name": "LOVE SUPREME Summer Day Party Series: Travie Bobbito, King Most, Bella D, & Friends",
+    "artists": [
+      "Travie Bobbito",
+      "King Most",
+      "Bella D",
+      "Friends"
+    ],
+    "venue": "The Chapel",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805609+00:00"
+  },
+  {
+    "id": "19hz-236",
+    "name": "Phantoms",
+    "artists": [
+      "Phantoms"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805616+00:00"
+  },
+  {
+    "id": "19hz-237",
+    "name": "Honeypacq, Andres, Lanos, Esejohnp, Ovanni, Zuela",
+    "artists": [
+      "Honeypacq",
+      "Andres",
+      "Lanos",
+      "Esejohnp",
+      "Ovanni"
+    ],
+    "venue": "SP2",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805624+00:00"
+  },
+  {
+    "id": "19hz-238",
+    "name": "Sound Lab: An Intermediate/Advanced DJ Experience and Party",
+    "artists": [
+      "An Intermediate/Advanced DJ Experience",
+      "Party"
+    ],
+    "venue": "Rhythm Section",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805631+00:00"
+  },
+  {
+    "id": "19hz-239",
+    "name": "Cal Welcome Week Rave",
+    "artists": [
+      "Cal Welcome Week Rave"
+    ],
+    "venue": "TBA",
+    "city": "Berkeley",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805638+00:00"
+  },
+  {
+    "id": "19hz-240",
+    "name": "San Jose Welcome Week Rave",
+    "artists": [
+      "San Jose Welcome Week Rave"
+    ],
+    "venue": "Tiki Pete",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805646+00:00"
+  },
+  {
+    "id": "19hz-242",
+    "name": "Boards Of Canada - Music Has The Right To Children | Envelop SF",
+    "artists": [
+      "Boards Of Canada - Music Has The Right To Children | Envelop SF"
+    ],
+    "venue": "Envelop At The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805660+00:00"
+  },
+  {
+    "id": "19hz-244",
+    "name": "Spice: Lite Heart, BRNDG",
+    "artists": [
+      "Lite Heart",
+      "BRNDG"
+    ],
+    "venue": "Faces Nightclub",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805674+00:00"
+  },
+  {
+    "id": "19hz-245",
+    "name": "Strut SF 4 Year Anniversary Feat Danny Daze",
+    "artists": [
+      "Strut SF 4 Year Anniversary Feat Danny Daze"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805681+00:00"
+  },
+  {
+    "id": "19hz-246",
+    "name": "Technosis",
+    "artists": [
+      "Technosis"
+    ],
+    "venue": "ReUnion Underground",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805687+00:00"
+  },
+  {
+    "id": "19hz-247",
+    "name": "3 Years of Shows: Mo's ki, Nino Msk, Agropol, Pap, Panderer, Tyler Ross, Joebreaker",
+    "artists": [
+      "Mo's ki",
+      "Nino Msk",
+      "Agropol",
+      "Pap",
+      "Panderer"
+    ],
+    "venue": "Madrone Art Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805694+00:00"
+  },
+  {
+    "id": "19hz-249",
+    "name": "SF Welcome Week Rave",
+    "artists": [
+      "SF Welcome Week Rave"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805707+00:00"
+  },
+  {
+    "id": "19hz-250",
+    "name": "Eli & Fur Dreams at Dusk Tour w/Tara Brooks, Chris Cauldron",
+    "artists": [
+      "Eli",
+      "Fur Dreams at Dusk Tour w/Tara Brooks",
+      "Chris Cauldron"
+    ],
+    "venue": "Aracely Cafe Treasure Island",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805714+00:00"
+  },
+  {
+    "id": "19hz-251",
+    "name": "We Are One: Road To The Burn Pre-Burn Party & Burner Mixer",
+    "artists": [
+      "Road To The Burn Pre-Burn Party",
+      "Burner Mixer"
+    ],
+    "venue": "Paris 75",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805721+00:00"
+  },
+  {
+    "id": "19hz-252",
+    "name": "Demotapes Dream Tour",
+    "artists": [
+      "Demotapes Dream Tour"
+    ],
+    "venue": "Rickshaw Stop",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805727+00:00"
+  },
+  {
+    "id": "19hz-253",
+    "name": "Sorry Papi - The All Girl Rave",
+    "artists": [
+      "Sorry Papi - The All Girl Rave"
+    ],
+    "venue": "Ace Of Spades",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805734+00:00"
+  },
+  {
+    "id": "19hz-254",
+    "name": "EDX, Stylus b2b Rossi, Audio D",
+    "artists": [
+      "EDX",
+      "Stylus",
+      "Rossi",
+      "Audio D"
+    ],
+    "venue": "Darling Aviary",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805741+00:00"
+  },
+  {
+    "id": "19hz-255",
+    "name": "Les Play House Tour: Cutso, J. Jaxx, RCADE, Trixamillion, XJEEZY, Zuri Alexa",
+    "artists": [
+      "Cutso",
+      "J. Jaxx",
+      "RCADE",
+      "Trixamillion",
+      "XJEEZY"
+    ],
+    "venue": "SP2",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805747+00:00"
+  },
+  {
+    "id": "19hz-256",
+    "name": "Looney Choonz: Hatter, Chris the Junglist, Jystdoe, Ihaveabomb, Gemstonebullets, Dark-O, Markiv",
+    "artists": [
+      "Hatter",
+      "Chris the Junglist",
+      "Jystdoe",
+      "Ihaveabomb",
+      "Gemstonebullets"
+    ],
+    "venue": "TBA",
+    "city": "East Bay",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805754+00:00"
+  },
+  {
+    "id": "19hz-257",
+    "name": "Madgrrl",
+    "artists": [
+      "Madgrrl"
+    ],
+    "venue": "The Rink Studios",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805761+00:00"
+  },
+  {
+    "id": "19hz-258",
+    "name": "916 House Party ft Cut Snake",
+    "artists": [
+      "916 House Party ft Cut Snake"
+    ],
+    "venue": "The Flamingo House",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805767+00:00"
+  },
+  {
+    "id": "19hz-259",
+    "name": "A. Deeplove (Andrew Vanwyngarden Of Mgmt)",
+    "artists": [
+      "A. Deeplove (Andrew Vanwyngarden Of Mgmt)"
+    ],
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805774+00:00"
+  },
+  {
+    "id": "19hz-260",
+    "name": "Canopy Club w/ Jerro",
+    "artists": [
+      "Canopy Club",
+      "Jerro"
+    ],
+    "venue": "The Mint",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805781+00:00"
+  },
+  {
+    "id": "19hz-261",
+    "name": "CYBER1A (Vertigo & BAD JUUJU), cherub.wya, Milli Meng, Natural Selection (DJ Buck & Zack Zoom), Moonpie",
+    "artists": [
+      "CYBER1A (Vertigo",
+      "BAD JUUJU)",
+      "cherub.wya",
+      "Milli Meng",
+      "Natural Selection (DJ Buck"
+    ],
+    "venue": "Underground",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805787+00:00"
+  },
+  {
+    "id": "19hz-262",
+    "name": "Vinylissimo: Nino Msk, Lead Teddy",
+    "artists": [
+      "Nino Msk",
+      "Lead Teddy"
+    ],
+    "venue": "Kilowatt Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805794+00:00"
+  },
+  {
+    "id": "19hz-263",
+    "name": "LUPA, JustJovani, Chimez (Chapas + Dimez), SNAQ b2b Rio Sky, Seira, Dopey Dana, Axela, Tastemaker, 4choko",
+    "artists": [
+      "LUPA",
+      "JustJovani",
+      "Chimez (Chapas",
+      "Dimez)",
+      "SNAQ"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805801+00:00"
+  },
+  {
+    "id": "19hz-264",
+    "name": "Nandu, Reza b2b Milado, Vann Essa b2b Sseda, Nataraja b2b Max Christiansen",
+    "artists": [
+      "Nandu",
+      "Reza",
+      "Milado",
+      "Vann Essa",
+      "Sseda"
+    ],
+    "venue": "Madarae",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805807+00:00"
+  },
+  {
+    "id": "19hz-265",
+    "name": "Robert Hood, Miss Parker, Server",
+    "artists": [
+      "Robert Hood",
+      "Miss Parker",
+      "Server"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805814+00:00"
+  },
+  {
+    "id": "19hz-266",
+    "name": "Valentino Khan",
+    "artists": [
+      "Valentino Khan"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805821+00:00"
+  },
+  {
+    "id": "19hz-268",
+    "name": "Hawthorn Feat. Slicr + Bonaparte Room Collective",
+    "artists": [
+      "Hawthorn Feat. Slicr",
+      "Bonaparte Room Collective"
+    ],
+    "venue": "Hawthorn",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805834+00:00"
+  },
+  {
+    "id": "19hz-269",
+    "name": "Kieran San Jose, Alec Cortez, ELC b2b Rodrii",
+    "artists": [
+      "Kieran San Jose",
+      "Alec Cortez",
+      "ELC",
+      "Rodrii"
+    ],
+    "venue": "Reverb",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805842+00:00"
+  },
+  {
+    "id": "19hz-270",
+    "name": "Klaudia Gawlas, Tara, Shivani",
+    "artists": [
+      "Klaudia Gawlas",
+      "Tara",
+      "Shivani"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805849+00:00"
+  },
+  {
+    "id": "19hz-272",
+    "name": "Over Yonder 1 Day Campout",
+    "artists": [
+      "Over Yonder 1 Day Campout"
+    ],
+    "venue": "TBA",
+    "city": "Norcal",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805863+00:00"
+  },
+  {
+    "id": "19hz-273",
+    "name": "Jerro - Canopy Club Rooftop Party",
+    "artists": [
+      "Jerro - Canopy Club Rooftop Party"
+    ],
+    "venue": "Hotel Via",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805871+00:00"
+  },
+  {
+    "id": "19hz-275",
+    "name": "Free Techno w/ Truncate, Adra, Zachary Noel, Saire",
+    "artists": [
+      "Free Techno",
+      "Truncate",
+      "Adra",
+      "Zachary Noel",
+      "Saire"
+    ],
+    "venue": "Salesforce Park",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805887+00:00"
+  },
+  {
+    "id": "19hz-276",
+    "name": "Club Crush: Brothel In Belize + Lossless, Softbyte, Dino & H.0Tter",
+    "artists": [
+      "Brothel In Belize",
+      "Lossless",
+      "Softbyte",
+      "Dino",
+      "H.0Tter"
+    ],
+    "venue": "Faight Collective",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805894+00:00"
+  },
+  {
+    "id": "19hz-277",
+    "name": "Grabbitz",
+    "artists": [
+      "Grabbitz"
+    ],
+    "venue": "Rickshaw Stop",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805901+00:00"
+  },
+  {
+    "id": "19hz-278",
+    "name": "Star Crash: Chroma Sea, Host Bodies, Nola Shade, DJ Huffy",
+    "artists": [
+      "Chroma Sea",
+      "Host Bodies",
+      "Nola Shade",
+      "DJ Huffy"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805909+00:00"
+  },
+  {
+    "id": "19hz-279",
+    "name": "Deep & Dope Presents: Kebin Van Reeken",
+    "artists": [
+      "Kebin Van Reeken"
+    ],
+    "venue": "Paname",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805916+00:00"
+  },
+  {
+    "id": "19hz-280",
+    "name": "Compact Disco : Mr. V, Rated R, Kenny Summit",
+    "artists": [
+      "Mr. V",
+      "Rated R",
+      "Kenny Summit"
+    ],
+    "venue": "Compact Disco",
+    "city": "Monterey",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805925+00:00"
+  },
+  {
+    "id": "19hz-281",
+    "name": "2 Year Anniversary Techno Trance Thursday",
+    "artists": [
+      "2 Year Anniversary Techno Trance Thursday"
+    ],
+    "venue": "Buzzworks",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805933+00:00"
+  },
+  {
+    "id": "19hz-282",
+    "name": "Dirtysnatcha",
+    "artists": [
+      "Dirtysnatcha"
+    ],
+    "venue": "Public Works Loft",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805940+00:00"
+  },
+  {
+    "id": "19hz-283",
+    "name": "Nurave 3.0: : Jon Casey, Buns, A-RIC, Day Astro B2B whoisbblu, Norae",
+    "artists": [
+      ": Jon Casey",
+      "Buns",
+      "A-RIC",
+      "Day Astro",
+      "whoisbblu"
+    ],
+    "venue": "Gray Area",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805948+00:00"
+  },
+  {
+    "id": "19hz-284",
+    "name": "Rohaan, Sonrisa, Alex Edward",
+    "artists": [
+      "Rohaan",
+      "Sonrisa",
+      "Alex Edward"
+    ],
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805955+00:00"
+  },
+  {
+    "id": "19hz-285",
+    "name": "Pan-Pot + Christopher Coe Live + Emanate",
+    "artists": [
+      "Pan-Pot",
+      "Christopher Coe Live",
+      "Emanate"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805962+00:00"
+  },
+  {
+    "id": "19hz-286",
+    "name": "Xvirad - Egodeath - Milla - Merdok - Brto - Huddy Mojo - Ahlexander",
+    "artists": [
+      "Xvirad - Egodeath - Milla - Merdok - Brto - Huddy Mojo - Ahlexander"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805969+00:00"
+  },
+  {
+    "id": "19hz-287",
+    "name": "Creature Rave: Stardust, DJ Rundat, Millyrockx, Princess Tornado, DJ Spadafora, Fizzgig, Spike",
+    "artists": [
+      "Stardust",
+      "DJ Rundat",
+      "Millyrockx",
+      "Princess Tornado",
+      "DJ Spadafora"
+    ],
+    "venue": "RampArt",
+    "city": "Arcata",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805976+00:00"
+  },
+  {
+    "id": "19hz-288",
+    "name": "Let's Go Disco w/ Lauren Murada and Party Dad",
+    "artists": [
+      "Let's Go Disco",
+      "Lauren Murada",
+      "Party Dad"
+    ],
+    "venue": "Madrone Art Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805984+00:00"
+  },
+  {
+    "id": "19hz-290",
+    "name": "Hawthorn Feat. Clee + Collected Groove",
+    "artists": [
+      "Hawthorn Feat. Clee",
+      "Collected Groove"
+    ],
+    "venue": "Hawthorn",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.805998+00:00"
+  },
+  {
+    "id": "19hz-291",
+    "name": "Roddy Lima",
+    "artists": [
+      "Roddy Lima"
+    ],
+    "venue": "Audio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806006+00:00"
+  },
+  {
+    "id": "19hz-292",
+    "name": "Nightfunk, BLK&WHT, OWELL",
+    "artists": [
+      "Nightfunk",
+      "BLK",
+      "WHT",
+      "OWELL"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806013+00:00"
+  },
+  {
+    "id": "19hz-294",
+    "name": "Les Play House Tour: J. Jaxx, Kilo.Wav, Salenie, bbcarolz, Spooki",
+    "artists": [
+      "J. Jaxx",
+      "Kilo.Wav",
+      "Salenie",
+      "bbcarolz",
+      "Spooki"
+    ],
+    "venue": "620 Jones St",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806028+00:00"
+  },
+  {
+    "id": "19hz-295",
+    "name": "Soft Serve Sunday: Josh Steers, Five, The Baptist, Danielito",
+    "artists": [
+      "Josh Steers",
+      "Five",
+      "The Baptist",
+      "Danielito"
+    ],
+    "venue": "The Cafe",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806035+00:00"
+  },
+  {
+    "id": "19hz-296",
+    "name": "Feelmore Sundays: Mr. V & Friends",
+    "artists": [
+      "Mr. V",
+      "Friends"
+    ],
+    "venue": "White Rabbit Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806042+00:00"
+  },
+  {
+    "id": "19hz-297",
+    "name": "Future Perfect: Shipwreck Detective, IXIANS, Pale Blu Dot, Station Point, Josietron, Heartworm, Pixelpusher",
+    "artists": [
+      "Shipwreck Detective",
+      "IXIANS",
+      "Pale Blu Dot",
+      "Station Point",
+      "Josietron"
+    ],
+    "venue": "Noc Noc",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806050+00:00"
+  },
+  {
+    "id": "19hz-299",
+    "name": "Max Cooper On Being",
+    "artists": [
+      "Max Cooper On Being"
+    ],
+    "venue": "Gray Area",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806064+00:00"
+  },
+  {
+    "id": "19hz-300",
+    "name": "Curse Mackey + SINE + Void Palace",
+    "artists": [
+      "Curse Mackey",
+      "SINE",
+      "Void Palace"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806072+00:00"
+  },
+  {
+    "id": "19hz-301",
+    "name": "French 79",
+    "artists": [
+      "French 79"
+    ],
+    "venue": "Bimbo's 365 Club",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806079+00:00"
+  },
+  {
+    "id": "19hz-303",
+    "name": "SF Black Pride presents Ball Out ft Mister Wllace, Newonce, LBXX, Align, Fibonacci, Junior",
+    "artists": [
+      "SF Black Pride presents Ball Out ft Mister Wllace",
+      "Newonce",
+      "LBXX",
+      "Align",
+      "Fibonacci"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806094+00:00"
+  },
+  {
+    "id": "19hz-304",
+    "name": "Max Cooper On Being 3D/Av Live",
+    "artists": [
+      "Max Cooper On Being 3D/Av Live"
+    ],
+    "venue": "Gray Area",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806101+00:00"
+  },
+  {
+    "id": "19hz-305",
+    "name": "Discovery Meadow: DJ Snake, Troyboi, Habstrakt, DJ Susan, Dream Takers, Cat Liu",
+    "artists": [
+      "DJ Snake",
+      "Troyboi",
+      "Habstrakt",
+      "DJ Susan",
+      "Dream Takers"
+    ],
+    "venue": "Discovery Meadow",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806108+00:00"
+  },
+  {
+    "id": "19hz-306",
+    "name": "Tycho + Brijean",
+    "artists": [
+      "Tycho",
+      "Brijean"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806115+00:00"
+  },
+  {
+    "id": "19hz-307",
+    "name": "Disco, Yes featuring Maurice Fulton, Nina Sol, Patrick Wilson",
+    "artists": [
+      "Disco",
+      "Yes featuring Maurice Fulton",
+      "Nina Sol",
+      "Patrick Wilson"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806122+00:00"
+  },
+  {
+    "id": "19hz-308",
+    "name": "Scissor w/ DJs Charles Hawthorne, Mina Milla, Bored Lord",
+    "artists": [
+      "Scissor",
+      "DJs Charles Hawthorne",
+      "Mina Milla",
+      "Bored Lord"
+    ],
+    "venue": "Thee Stork Club",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806130+00:00"
+  },
+  {
+    "id": "19hz-309",
+    "name": "Juiced: Lonald J. Bandz, Ani Klang, ray reck, Rivs, Rau, Hellatallbaby",
+    "artists": [
+      "Lonald J. Bandz",
+      "Ani Klang",
+      "ray reck",
+      "Rivs",
+      "Rau"
+    ],
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806137+00:00"
+  },
+  {
+    "id": "19hz-310",
+    "name": "Washburn Bass Night: REDBLOOM, Dockmaster, Variance Krew, JYSTDOE b2b Pretty Problem, XT",
+    "artists": [
+      "REDBLOOM",
+      "Dockmaster",
+      "Variance Krew",
+      "JYSTDOE",
+      "Pretty Problem"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806144+00:00"
+  },
+  {
+    "id": "19hz-311",
+    "name": "Demaya",
+    "artists": [
+      "Demaya"
+    ],
+    "venue": "Madarae",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806152+00:00"
+  },
+  {
+    "id": "19hz-312",
+    "name": "Indie Sleaze Please",
+    "artists": [
+      "Indie Sleaze Please"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806159+00:00"
+  },
+  {
+    "id": "19hz-313",
+    "name": "Sbtrkt, Taiki Nulight, Adware, Amina Acid, EK, Felly Fell, Kaytree, ZZ",
+    "artists": [
+      "Sbtrkt",
+      "Taiki Nulight",
+      "Adware",
+      "Amina Acid",
+      "EK"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806168+00:00"
+  },
+  {
+    "id": "19hz-315",
+    "name": "Anoluxx",
+    "artists": [
+      "Anoluxx"
+    ],
+    "venue": "Reverb",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806183+00:00"
+  },
+  {
+    "id": "19hz-316",
+    "name": "Hawthorn Feat. Dirty Not Sorry Takeover",
+    "artists": [
+      "Hawthorn Feat. Dirty Not Sorry Takeover"
+    ],
+    "venue": "Hawthorn",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806190+00:00"
+  },
+  {
+    "id": "19hz-318",
+    "name": "Discovery Meadow: RL Grime, Dr. Fresch, What So Not, Canabliss, All The Reason, Catalyst",
+    "artists": [
+      "RL Grime",
+      "Dr. Fresch",
+      "What So Not",
+      "Canabliss",
+      "All The Reason"
+    ],
+    "venue": "Discovery Meadow",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806203+00:00"
+  },
+  {
+    "id": "19hz-319",
+    "name": "ITADAKIMASU! Anime Rave",
+    "artists": [
+      "ITADAKIMASU! Anime Rave"
+    ],
+    "venue": "KBar Underground and Koja Kitchen",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806210+00:00"
+  },
+  {
+    "id": "19hz-321",
+    "name": "Electric Vibes: Bayce x Sriracha Man, Dayfish, Mvsty, Stayz, Panic",
+    "artists": [
+      "Bayce x Sriracha Man",
+      "Dayfish",
+      "Mvsty",
+      "Stayz",
+      "Panic"
+    ],
+    "venue": "The Rose",
+    "city": "Fresno",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806224+00:00"
+  },
+  {
+    "id": "19hz-322",
+    "name": "Bass Vault Weekender Night 1: The Plan w/ Devin Wild, Keltek, Chilman Gun B2B Vinsin, Barricade, EmYtnw0rb",
+    "artists": [
+      "The Plan",
+      "Devin Wild",
+      "Keltek",
+      "Chilman Gun",
+      "Vinsin"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806230+00:00"
+  },
+  {
+    "id": "19hz-323",
+    "name": "Concretecut: Eera + Tomu DJ + Espurr",
+    "artists": [
+      "Eera",
+      "Tomu DJ",
+      "Espurr"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806237+00:00"
+  },
+  {
+    "id": "19hz-324",
+    "name": "Riot Ten",
+    "artists": [
+      "Riot Ten"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806244+00:00"
+  },
+  {
+    "id": "19hz-325",
+    "name": "Hot Meal Ft. Bad Boombox, Mija, Mischluft & Ollie Lishman",
+    "artists": [
+      "Hot Meal Ft. Bad Boombox",
+      "Mija",
+      "Mischluft",
+      "Ollie Lishman"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806250+00:00"
+  },
+  {
+    "id": "19hz-326",
+    "name": "Harvest: Bonesurf, Deadboldt, Grasshoppa, Nixxi, Emcee Tell, Ray Uptown, R3M, The Doctor",
+    "artists": [
+      "Bonesurf",
+      "Deadboldt",
+      "Grasshoppa",
+      "Nixxi",
+      "Emcee Tell"
+    ],
+    "venue": "Redwood Underground",
+    "city": "Santa Rosa",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806257+00:00"
+  },
+  {
+    "id": "19hz-327",
+    "name": "Bass Vault Weekender",
+    "artists": [
+      "Bass Vault Weekender"
+    ],
+    "venue": "Multiple Venues",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806263+00:00"
+  },
+  {
+    "id": "19hz-328",
+    "name": "Silver Panda, Tiburon, Left On Read",
+    "artists": [
+      "Silver Panda",
+      "Tiburon",
+      "Left On Read"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806270+00:00"
+  },
+  {
+    "id": "19hz-330",
+    "name": "Bass Vault Weekender Day 2: The Team w/ Chilman Gun, DRO, Brizzy, The Buckness, Dayinknight",
+    "artists": [
+      "The Team",
+      "Chilman Gun",
+      "DRO",
+      "Brizzy",
+      "The Buckness"
+    ],
+    "venue": "The Great Northern",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806284+00:00"
+  },
+  {
+    "id": "19hz-331",
+    "name": "Daft Disko",
+    "artists": [
+      "Daft Disko"
+    ],
+    "venue": "Audio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806290+00:00"
+  },
+  {
+    "id": "19hz-332",
+    "name": "Bass Vault Weekender Night 2: The Heist w/ Bioweapon, Code Black, Audiofreq, NRGetics, Faded, Frijol, Detonatorz, Altered, Tech 9, DJ Tsuboi",
+    "artists": [
+      "The Heist",
+      "Bioweapon",
+      "Code Black",
+      "Audiofreq",
+      "NRGetics"
+    ],
+    "venue": "The Foundry",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806297+00:00"
+  },
+  {
+    "id": "19hz-334",
+    "name": "Afrojack",
+    "artists": [
+      "Afrojack"
+    ],
+    "venue": "Svn West Rooftop",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806310+00:00"
+  },
+  {
+    "id": "19hz-335",
+    "name": "Throttle Thursday: Reinier Zonneveld",
+    "artists": [
+      "Reinier Zonneveld"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806317+00:00"
+  },
+  {
+    "id": "19hz-336",
+    "name": "Destination Festival",
+    "artists": [
+      "Destination Festival"
+    ],
+    "venue": "Black Oak Ranch",
+    "city": "Laytonville",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806324+00:00"
+  },
+  {
+    "id": "19hz-337",
+    "name": "Dazegxd and Technopagan",
+    "artists": [
+      "Dazegxd",
+      "Technopagan"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806330+00:00"
+  },
+  {
+    "id": "19hz-339",
+    "name": "Frank Walker",
+    "artists": [
+      "Frank Walker"
+    ],
+    "venue": "Temple Nightclub",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806345+00:00"
+  },
+  {
+    "id": "19hz-340",
+    "name": "Discip, Jordy, Kenny Cordeiro",
+    "artists": [
+      "Discip",
+      "Jordy",
+      "Kenny Cordeiro"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806352+00:00"
+  },
+  {
+    "id": "19hz-341",
+    "name": "14 Years of Direct to Earth with Joel Mull, Kr!z, Pfirter, Shinedoe, + Residents",
+    "artists": [
+      "14 Years of Direct to Earth",
+      "Joel Mull",
+      "Kr!z",
+      "Pfirter",
+      "Shinedoe"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806360+00:00"
+  },
+  {
+    "id": "19hz-343",
+    "name": "Honey Dijon | Sunset Party",
+    "artists": [
+      "Honey Dijon | Sunset Party"
+    ],
+    "venue": "Gold Bar Treasure Island",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806374+00:00"
+  },
+  {
+    "id": "19hz-344",
+    "name": "Kayzo: Unleashed XL '25",
+    "artists": [
+      "Unleashed XL '25"
+    ],
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806381+00:00"
+  },
+  {
+    "id": "19hz-345",
+    "name": "Thievery Corporation",
+    "artists": [
+      "Thievery Corporation"
+    ],
+    "venue": "Fox Theater",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806389+00:00"
+  },
+  {
+    "id": "19hz-346",
+    "name": "A Nite Dedicated to DJ Gargamel",
+    "artists": [
+      "A Nite Dedicated to DJ Gargamel"
+    ],
+    "venue": "Hello Stranger Bar",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806396+00:00"
+  },
+  {
+    "id": "19hz-347",
+    "name": "After Life: Street Cleaner, Megatronix, Elias bagley, Danny Delorean, Starr Noir, Plastic Disease",
+    "artists": [
+      "Street Cleaner",
+      "Megatronix",
+      "Elias bagley",
+      "Danny Delorean",
+      "Starr Noir"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806403+00:00"
+  },
+  {
+    "id": "19hz-348",
+    "name": "Booka Shade (DJ Set)",
+    "artists": [
+      "Booka Shade (DJ Set)"
+    ],
+    "venue": "The Great Northern",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806411+00:00"
+  },
+  {
+    "id": "19hz-349",
+    "name": "Slay The Night - Femmes On Decks: Ella, Jlittle, Empress",
+    "artists": [
+      "Ella",
+      "Jlittle",
+      "Empress"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806418+00:00"
+  },
+  {
+    "id": "19hz-350",
+    "name": "Andrea Botez: Blacklist",
+    "artists": [
+      "Blacklist"
+    ],
+    "venue": "TBA",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806426+00:00"
+  },
+  {
+    "id": "19hz-352",
+    "name": "Poolside's Daytime Disco",
+    "artists": [
+      "Poolside's Daytime Disco"
+    ],
+    "venue": "Union Square",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806440+00:00"
+  },
+  {
+    "id": "19hz-353",
+    "name": "Anamanaguchi: The Buckwild Tour, with sobs",
+    "artists": [
+      "The Buckwild Tour",
+      "sobs"
+    ],
+    "venue": "Harlow's",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806449+00:00"
+  },
+  {
+    "id": "19hz-355",
+    "name": "Anamanaguchi: 'The Buckwild Tour'",
+    "artists": [
+      "'The Buckwild Tour'"
+    ],
+    "venue": "August Hall",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806464+00:00"
+  },
+  {
+    "id": "19hz-356",
+    "name": "Chillits 2025",
+    "artists": [
+      "Chillits 2025"
+    ],
+    "venue": "Black Oak Ranch",
+    "city": "Laytonville",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806471+00:00"
+  },
+  {
+    "id": "19hz-357",
+    "name": "Temple Of Gold: An Ecstatic Dance Party w/ Kr3ture",
+    "artists": [
+      "An Ecstatic Dance Party",
+      "Kr3ture"
+    ],
+    "venue": "The Center SF",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806478+00:00"
+  },
+  {
+    "id": "19hz-358",
+    "name": "Supertask, Spoken Bird, Shadow Spirit, Jessiecat",
+    "artists": [
+      "Supertask",
+      "Spoken Bird",
+      "Shadow Spirit",
+      "Jessiecat"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806486+00:00"
+  },
+  {
+    "id": "19hz-359",
+    "name": "Tchami & AC Slater: Confession Vs. Night Bass",
+    "artists": [
+      "Confession Vs. Night Bass"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806493+00:00"
+  },
+  {
+    "id": "19hz-360",
+    "name": "Laszewo",
+    "artists": [
+      "Laszewo"
+    ],
+    "venue": "The Regency Ballroom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806500+00:00"
+  },
+  {
+    "id": "19hz-361",
+    "name": "Kitty Club - Seduza",
+    "artists": [
+      "Kitty Club - Seduza"
+    ],
+    "venue": "Redlight Lounge",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806508+00:00"
+  },
+  {
+    "id": "19hz-362",
+    "name": "Texture Summit Pres. Luca Lozano, Mr. Ho & Tommy Pickles",
+    "artists": [
+      "Texture Summit Pres. Luca Lozano",
+      "Mr. Ho",
+      "Tommy Pickles"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806515+00:00"
+  },
+  {
+    "id": "19hz-364",
+    "name": "Sultan + Shepard",
+    "artists": [
+      "Sultan",
+      "Shepard"
+    ],
+    "venue": "Phoenix Hotel",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806530+00:00"
+  },
+  {
+    "id": "19hz-365",
+    "name": "Deorro",
+    "artists": [
+      "Deorro"
+    ],
+    "venue": "Discovery Meadow",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806537+00:00"
+  },
+  {
+    "id": "19hz-366",
+    "name": "Fatima Hajji",
+    "artists": [
+      "Fatima Hajji"
+    ],
+    "venue": "The Historic SF Mint",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806544+00:00"
+  },
+  {
+    "id": "19hz-367",
+    "name": "Kruder & Dorfmeister",
+    "artists": [
+      "Kruder",
+      "Dorfmeister"
+    ],
+    "venue": "Fox Theater",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806552+00:00"
+  },
+  {
+    "id": "19hz-368",
+    "name": "Ott (Live), kLL sMTH & ratchaelbeats",
+    "artists": [
+      "Ott (Live)",
+      "kLL sMTH",
+      "ratchaelbeats"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806559+00:00"
+  },
+  {
+    "id": "19hz-369",
+    "name": "Bambii, Anz, jcore, jmo corleone, likeholywine, Just Another Bitch, RITCHRD",
+    "artists": [
+      "Bambii",
+      "Anz",
+      "jcore",
+      "jmo corleone",
+      "likeholywine"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806566+00:00"
+  },
+  {
+    "id": "19hz-370",
+    "name": "Pegassi, Cat Liu, Jawba",
+    "artists": [
+      "Pegassi",
+      "Cat Liu",
+      "Jawba"
+    ],
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806574+00:00"
+  },
+  {
+    "id": "19hz-372",
+    "name": "OMNOM Day Party",
+    "artists": [
+      "OMNOM Day Party"
+    ],
+    "venue": "Social Dayclub Rooftop",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806588+00:00"
+  },
+  {
+    "id": "19hz-373",
+    "name": "A Sunset Party At The Ruins w/ Francis Mercier",
+    "artists": [
+      "A Sunset Party At The Ruins",
+      "Francis Mercier"
+    ],
+    "venue": "The Ruins, 1 Mallen Wy",
+    "city": "American Canyon",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806596+00:00"
+  },
+  {
+    "id": "19hz-374",
+    "name": "Desire, Johnny Jewel",
+    "artists": [
+      "Desire",
+      "Johnny Jewel"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806603+00:00"
+  },
+  {
+    "id": "19hz-375",
+    "name": "Dabeull Live Band",
+    "artists": [
+      "Dabeull Live Band"
+    ],
+    "venue": "The Regency Ballroom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806610+00:00"
+  },
+  {
+    "id": "19hz-377",
+    "name": "Portola Music Festival 2025",
+    "artists": [
+      "Portola Music Festival 2025"
+    ],
+    "venue": "401 Cesar Chavez",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806630+00:00"
+  },
+  {
+    "id": "19hz-378",
+    "name": "DJ Pauly D",
+    "artists": [
+      "DJ Pauly D"
+    ],
+    "venue": "Temple Nightclub",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806637+00:00"
+  },
+  {
+    "id": "19hz-379",
+    "name": "Portal:Afterdark",
+    "artists": [
+      "Afterdark"
+    ],
+    "venue": "620 Jones",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806644+00:00"
+  },
+  {
+    "id": "19hz-380",
+    "name": "Ben UFO + Nick Leon + Surusinghe",
+    "artists": [
+      "Ben UFO",
+      "Nick Leon",
+      "Surusinghe"
+    ],
+    "venue": "Monument",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806652+00:00"
+  },
+  {
+    "id": "19hz-381",
+    "name": "BNKR: Special Guest",
+    "artists": [
+      "Special Guest"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806659+00:00"
+  },
+  {
+    "id": "19hz-384",
+    "name": "The Prodigy",
+    "artists": [
+      "The Prodigy"
+    ],
+    "venue": "The Warfield",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806680+00:00"
+  },
+  {
+    "id": "19hz-385",
+    "name": "Mystery Skulls",
+    "artists": [
+      "Mystery Skulls"
+    ],
+    "venue": "Cornerstone",
+    "city": "Berkeley",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806687+00:00"
+  },
+  {
+    "id": "19hz-386",
+    "name": "PROX. w// 3li - VJ, Entropy Worship, Good Question, Indy Nyles, Torie, Victor Vega",
+    "artists": [
+      "PROX. w// 3li - VJ",
+      "Entropy Worship",
+      "Good Question",
+      "Indy Nyles",
+      "Torie"
+    ],
+    "venue": "Underground",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806694+00:00"
+  },
+  {
+    "id": "19hz-387",
+    "name": "Yoi Toki - A Future Funk Party ft Yung Bae",
+    "artists": [
+      "Yoi Toki - A Future Funk Party ft Yung Bae"
+    ],
+    "venue": "Ace Of Spades",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806700+00:00"
+  },
+  {
+    "id": "19hz-388",
+    "name": "Chaos In The Cbd, Jeremy Castillo b2b Mishka",
+    "artists": [
+      "Chaos In The Cbd",
+      "Jeremy Castillo",
+      "Mishka"
+    ],
+    "venue": "The Foundry",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806707+00:00"
+  },
+  {
+    "id": "19hz-389",
+    "name": "Da Tweekaz",
+    "artists": [
+      "Da Tweekaz"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806714+00:00"
+  },
+  {
+    "id": "19hz-390",
+    "name": "Horse Meat Disco",
+    "artists": [
+      "Horse Meat Disco"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806720+00:00"
+  },
+  {
+    "id": "19hz-391",
+    "name": "Voyeur: Victor Rodriguez, Jim Hopkins, Jesus Montanez, Dmn Twnk, Snaq, 4choko",
+    "artists": [
+      "Victor Rodriguez",
+      "Jim Hopkins",
+      "Jesus Montanez",
+      "Dmn Twnk",
+      "Snaq"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806727+00:00"
+  },
+  {
+    "id": "19hz-392",
+    "name": "Squish X Suzio: Folsom Ft Manuka Honey + Ccl + Tayhana, Yuca Frita",
+    "artists": [
+      "Folsom Ft Manuka Honey",
+      "Ccl",
+      "Tayhana",
+      "Yuca Frita"
+    ],
+    "venue": "Monument",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806734+00:00"
+  },
+  {
+    "id": "19hz-394",
+    "name": "Unity: Spun, Arturo Garces, Karizma, Weird Disko, Funkison, J Alvarez, Garrison, Miagma, Cantos, Lana, Brian Chaffins, Steve-O, Alex Gold, Jawn Gee, K-Dubb, Mar Star",
+    "artists": [
+      "Spun",
+      "Arturo Garces",
+      "Karizma",
+      "Weird Disko",
+      "Funkison"
+    ],
+    "venue": "TBA",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806748+00:00"
+  },
+  {
+    "id": "19hz-395",
+    "name": "Bare Chest Calendar - Charity Event: Euro Steve",
+    "artists": [
+      "Euro Steve"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806754+00:00"
+  },
+  {
+    "id": "19hz-396",
+    "name": "Lost Miracle Rooftop Party w/ Sebastien Leger B2B Roy Rosenfeld",
+    "artists": [
+      "Lost Miracle Rooftop Party",
+      "Sebastien Leger",
+      "Roy Rosenfeld"
+    ],
+    "venue": "620 Jones",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806761+00:00"
+  },
+  {
+    "id": "19hz-397",
+    "name": "Disclosure (Live)",
+    "artists": [
+      "Disclosure (Live)"
+    ],
+    "venue": "Greek Theatre",
+    "city": "Berkeley",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806768+00:00"
+  },
+  {
+    "id": "19hz-398",
+    "name": "Joe Kay",
+    "artists": [
+      "Joe Kay"
+    ],
+    "venue": "The Regency Ballroom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806774+00:00"
+  },
+  {
+    "id": "19hz-399",
+    "name": "Doctor P, Flux Pavilion, Ayvo, Redbloom, DJ W4X",
+    "artists": [
+      "Doctor P",
+      "Flux Pavilion",
+      "Ayvo",
+      "Redbloom",
+      "DJ W4X"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806781+00:00"
+  },
+  {
+    "id": "19hz-400",
+    "name": "Gui Boratto",
+    "artists": [
+      "Gui Boratto"
+    ],
+    "venue": "Audio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806788+00:00"
+  },
+  {
+    "id": "19hz-403",
+    "name": "Disclosure (Live), Villager",
+    "artists": [
+      "Disclosure (Live)",
+      "Villager"
+    ],
+    "venue": "Frost Amphitheater",
+    "city": "Palo Alto",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806808+00:00"
+  },
+  {
+    "id": "19hz-405",
+    "name": "Polo & Pan",
+    "artists": [
+      "Polo",
+      "Pan"
+    ],
+    "venue": "Frost Amphitheater At Stanford",
+    "city": "Palo Alto",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806822+00:00"
+  },
+  {
+    "id": "19hz-406",
+    "name": "Big Wild",
+    "artists": [
+      "Big Wild"
+    ],
+    "venue": "Channel 24",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806828+00:00"
+  },
+  {
+    "id": "19hz-407",
+    "name": "Two Lanes",
+    "artists": [
+      "Two Lanes"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806836+00:00"
+  },
+  {
+    "id": "19hz-408",
+    "name": "Ydg, Dazzle, Nessli, Hiraeth",
+    "artists": [
+      "Ydg",
+      "Dazzle",
+      "Nessli",
+      "Hiraeth"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806843+00:00"
+  },
+  {
+    "id": "19hz-410",
+    "name": "Chase and Status, Mary Droppinz, Whethan",
+    "artists": [
+      "Chase",
+      "Status",
+      "Mary Droppinz",
+      "Whethan"
+    ],
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806857+00:00"
+  },
+  {
+    "id": "19hz-411",
+    "name": "Weekender",
+    "artists": [
+      "Weekender"
+    ],
+    "venue": "TBA",
+    "city": "Bay Area",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806865+00:00"
+  },
+  {
+    "id": "19hz-413",
+    "name": "Bradeazy",
+    "artists": [
+      "Bradeazy"
+    ],
+    "venue": "MOTIV",
+    "city": "Santa Cruz",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806879+00:00"
+  },
+  {
+    "id": "19hz-414",
+    "name": "Acraze, Deeper Purpose, Fallon",
+    "artists": [
+      "Acraze",
+      "Deeper Purpose",
+      "Fallon"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806887+00:00"
+  },
+  {
+    "id": "19hz-415",
+    "name": "Wreckno, Sippy",
+    "artists": [
+      "Wreckno",
+      "Sippy"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806894+00:00"
+  },
+  {
+    "id": "19hz-417",
+    "name": "Autechre, Mark Broom",
+    "artists": [
+      "Autechre",
+      "Mark Broom"
+    ],
+    "venue": "Regency Ballroom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806909+00:00"
+  },
+  {
+    "id": "19hz-418",
+    "name": "Iamx",
+    "artists": [
+      "Iamx"
+    ],
+    "venue": "The Chapel",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806916+00:00"
+  },
+  {
+    "id": "19hz-419",
+    "name": "Iamx: Fault Lines2 Tour",
+    "artists": [
+      "Fault Lines2 Tour"
+    ],
+    "venue": "The Chapel",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806923+00:00"
+  },
+  {
+    "id": "19hz-421",
+    "name": "PhaseOne, Beastboi",
+    "artists": [
+      "PhaseOne",
+      "Beastboi"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806938+00:00"
+  },
+  {
+    "id": "19hz-422",
+    "name": "Grave Rave w/ Riot",
+    "artists": [
+      "Grave Rave",
+      "Riot"
+    ],
+    "venue": "The Midway Gods and Monsters",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806945+00:00"
+  },
+  {
+    "id": "19hz-423",
+    "name": "Peach, DJ Babatr, Gabrielle Kwarteng, Syz, Farsight, Skiis, likeholywine, Papa Xanny, Sholim Eso, nonsuit",
+    "artists": [
+      "Peach",
+      "DJ Babatr",
+      "Gabrielle Kwarteng",
+      "Syz",
+      "Farsight"
+    ],
+    "venue": "The Great Northern",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806953+00:00"
+  },
+  {
+    "id": "19hz-425",
+    "name": "Breakaway NorCal 2025",
+    "artists": [
+      "Breakaway NorCal 2025"
+    ],
+    "venue": "TBA",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806967+00:00"
+  },
+  {
+    "id": "19hz-426",
+    "name": "Crankdat, Jauz, Cyclops, Usaybflow, DJ Kang",
+    "artists": [
+      "Crankdat",
+      "Jauz",
+      "Cyclops",
+      "Usaybflow",
+      "DJ Kang"
+    ],
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806975+00:00"
+  },
+  {
+    "id": "19hz-427",
+    "name": "IAMX: Fault Lines 2 Tour, with Club Drugs",
+    "artists": [
+      "Fault Lines 2 Tour",
+      "Club Drugs"
+    ],
+    "venue": "Harlow's",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806982+00:00"
+  },
+  {
+    "id": "19hz-428",
+    "name": "It's Murph: Through My System Tour",
+    "artists": [
+      "Through My System Tour"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806990+00:00"
+  },
+  {
+    "id": "19hz-429",
+    "name": "Phaseone Presents Terranova Album Tour w/BeastBoi",
+    "artists": [
+      "Phaseone Presents Terranova Album Tour w/BeastBoi"
+    ],
+    "venue": "The Rink Studios",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.806997+00:00"
+  },
+  {
+    "id": "19hz-431",
+    "name": "Purity Ring",
+    "artists": [
+      "Purity Ring"
+    ],
+    "venue": "The Warfield",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807016+00:00"
+  },
+  {
+    "id": "19hz-432",
+    "name": "Smerz",
+    "artists": [
+      "Smerz"
+    ],
+    "venue": "Cafe Du Nord",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807023+00:00"
+  },
+  {
+    "id": "19hz-434",
+    "name": "Throttle Thursday: Marie Vaunt",
+    "artists": [
+      "Marie Vaunt"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807038+00:00"
+  },
+  {
+    "id": "19hz-435",
+    "name": "Eli Brown",
+    "artists": [
+      "Eli Brown"
+    ],
+    "venue": "Palace Of Fine Arts",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807046+00:00"
+  },
+  {
+    "id": "19hz-436",
+    "name": "DJ Habibeats: Culture Shock",
+    "artists": [
+      "Culture Shock"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807053+00:00"
+  },
+  {
+    "id": "19hz-438",
+    "name": "Burning Man Decompression 2025",
+    "artists": [
+      "Burning Man Decompression 2025"
+    ],
+    "venue": "The Loom",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807068+00:00"
+  },
+  {
+    "id": "19hz-443",
+    "name": "Sultan + Shepard DJ Set",
+    "artists": [
+      "Sultan",
+      "Shepard DJ Set"
+    ],
+    "venue": "Social",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807104+00:00"
+  },
+  {
+    "id": "19hz-445",
+    "name": "Kaytranada, Justice",
+    "artists": [
+      "Kaytranada",
+      "Justice"
+    ],
+    "venue": "Oakland Arena",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807119+00:00"
+  },
+  {
+    "id": "19hz-446",
+    "name": "Subtronics, Level Up, Ravenscoon, SOTA, Strobez",
+    "artists": [
+      "Subtronics",
+      "Level Up",
+      "Ravenscoon",
+      "SOTA",
+      "Strobez"
+    ],
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807126+00:00"
+  },
+  {
+    "id": "19hz-447",
+    "name": "Subtronics, Inzo, Eazybaked, Nayan, Know Good",
+    "artists": [
+      "Subtronics",
+      "Inzo",
+      "Eazybaked",
+      "Nayan",
+      "Know Good"
+    ],
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807134+00:00"
+  },
+  {
+    "id": "19hz-448",
+    "name": "KRS-One",
+    "artists": [
+      "KRS-One"
+    ],
+    "venue": "The Freight",
+    "city": "Berkeley",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807141+00:00"
+  },
+  {
+    "id": "19hz-449",
+    "name": "The Magician",
+    "artists": [
+      "The Magician"
+    ],
+    "venue": "Audio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807148+00:00"
+  },
+  {
+    "id": "19hz-450",
+    "name": "Jigitz",
+    "artists": [
+      "Jigitz"
+    ],
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807155+00:00"
+  },
+  {
+    "id": "19hz-452",
+    "name": "Cloonee",
+    "artists": [
+      "Cloonee"
+    ],
+    "venue": "Treasure Island GAA Field",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807170+00:00"
+  },
+  {
+    "id": "19hz-453",
+    "name": "Subtronics, Mersiv, Smoakland, Dennett, Xerxes",
+    "artists": [
+      "Subtronics",
+      "Mersiv",
+      "Smoakland",
+      "Dennett",
+      "Xerxes"
+    ],
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807177+00:00"
+  },
+  {
+    "id": "19hz-455",
+    "name": "Alan Dixon",
+    "artists": [
+      "Alan Dixon"
+    ],
+    "venue": "Hotel Via Rooftop",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807190+00:00"
+  },
+  {
+    "id": "19hz-456",
+    "name": "Halloween Sunset Party at The Barn: Hugel, Jlittle, Emilio, 3NZO",
+    "artists": [
+      "Hugel",
+      "Jlittle",
+      "Emilio",
+      "3NZO"
+    ],
+    "venue": "The Barn",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807197+00:00"
+  },
+  {
+    "id": "19hz-457",
+    "name": "Pachyman, Mndsgn",
+    "artists": [
+      "Pachyman",
+      "Mndsgn"
+    ],
+    "venue": "The Chapel",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807204+00:00"
+  },
+  {
+    "id": "19hz-458",
+    "name": "Marc Rebillet",
+    "artists": [
+      "Marc Rebillet"
+    ],
+    "venue": "Channel 24",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807211+00:00"
+  },
+  {
+    "id": "19hz-459",
+    "name": "Slander",
+    "artists": [
+      "Slander"
+    ],
+    "venue": "Heart Health Park",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807217+00:00"
+  },
+  {
+    "id": "19hz-460",
+    "name": "Substance 2025: ADULT, A Place to Bury Strangers, Geneva Jacuzzi, Still Ruins, Sleek Teeth, Pink Stilleto, TR/ST, Pixel Grip, Night in Athens, Bestial Mouths, Automelodi, Normal Bias, TR/ST, Martin Dupont, Xeno & Oaklander, Sacred Skin, Topographies, Shoto",
+    "artists": [
+      "ADULT",
+      "A Place to Bury Strangers",
+      "Geneva Jacuzzi",
+      "Still Ruins",
+      "Sleek Teeth"
+    ],
+    "venue": "Great American Music Hall",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807224+00:00"
+  },
+  {
+    "id": "19hz-461",
+    "name": "Spooky Rave",
+    "artists": [
+      "Spooky Rave"
+    ],
+    "venue": "The Catalyst",
+    "city": "Santa Cruz",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807231+00:00"
+  },
+  {
+    "id": "19hz-462",
+    "name": "Green Gorilla Lounge: Mark Farina, Doc Martin, DJ M3, Anthony Mansfield",
+    "artists": [
+      "Mark Farina",
+      "Doc Martin",
+      "DJ M3",
+      "Anthony Mansfield"
+    ],
+    "venue": "The Great Northern",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807237+00:00"
+  },
+  {
+    "id": "19hz-463",
+    "name": "Midland, Laurel Halo, Jonny From Space, MILANA, likeholywine, Milos Gilic, nonsuit, Papa Xanny",
+    "artists": [
+      "Midland",
+      "Laurel Halo",
+      "Jonny From Space",
+      "MILANA",
+      "likeholywine"
+    ],
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807244+00:00"
+  },
+  {
+    "id": "19hz-465",
+    "name": "TR/ST, Pixel Grip, Night in Athens, Bestial Mouths, Automelodi, Normal Bias",
+    "artists": [
+      "TR/ST",
+      "Pixel Grip",
+      "Night in Athens",
+      "Bestial Mouths",
+      "Automelodi"
+    ],
+    "venue": "Great American Music Hall",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807258+00:00"
+  },
+  {
+    "id": "19hz-466",
+    "name": "Ghost Palace Halloween Party",
+    "artists": [
+      "Ghost Palace Halloween Party"
+    ],
+    "venue": "The Palace of Fine Arts",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807264+00:00"
+  },
+  {
+    "id": "19hz-468",
+    "name": "TR/ST, Martin Dupont, Xeno & Oaklander, Sacred Skin, Topographies, Skoto",
+    "artists": [
+      "TR/ST",
+      "Martin Dupont",
+      "Xeno",
+      "Oaklander",
+      "Sacred Skin"
+    ],
+    "venue": "Great American Music Hall",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807278+00:00"
+  },
+  {
+    "id": "19hz-469",
+    "name": "Griz, Gramatik, Lyny, Effin",
+    "artists": [
+      "Griz",
+      "Gramatik",
+      "Lyny",
+      "Effin"
+    ],
+    "venue": "Cow Palace",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807284+00:00"
+  },
+  {
+    "id": "19hz-471",
+    "name": "Griz, Levity, Lumasi, Steller, Capochino",
+    "artists": [
+      "Griz",
+      "Levity",
+      "Lumasi",
+      "Steller",
+      "Capochino"
+    ],
+    "venue": "Cow Palace",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807297+00:00"
+  },
+  {
+    "id": "19hz-472",
+    "name": "Ic3peak",
+    "artists": [
+      "Ic3peak"
+    ],
+    "venue": "The Uc Theatre",
+    "city": "Berkeley",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807304+00:00"
+  },
+  {
+    "id": "19hz-474",
+    "name": "Cut Copy, Ora The Molecule",
+    "artists": [
+      "Cut Copy",
+      "Ora The Molecule"
+    ],
+    "venue": "Regency Ballroom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807318+00:00"
+  },
+  {
+    "id": "19hz-475",
+    "name": "Chris Lake",
+    "artists": [
+      "Chris Lake"
+    ],
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807324+00:00"
+  },
+  {
+    "id": "19hz-478",
+    "name": "Dimension",
+    "artists": [
+      "Dimension"
+    ],
+    "venue": "The Gold Bar Hangar",
+    "city": "Alameda",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807346+00:00"
+  },
+  {
+    "id": "19hz-479",
+    "name": "Booka Shade (Live)",
+    "artists": [
+      "Booka Shade (Live)"
+    ],
+    "venue": "The Great Northern",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807353+00:00"
+  },
+  {
+    "id": "19hz-481",
+    "name": "Kerala Dust",
+    "artists": [
+      "Kerala Dust"
+    ],
+    "venue": "Bimbo's 365 Club",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807368+00:00"
+  },
+  {
+    "id": "19hz-482",
+    "name": "Fish56octagon",
+    "artists": [
+      "Fish56octagon"
+    ],
+    "venue": "Audio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807375+00:00"
+  },
+  {
+    "id": "19hz-483",
+    "name": "Timmy Trumpet",
+    "artists": [
+      "Timmy Trumpet"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807383+00:00"
+  },
+  {
+    "id": "19hz-484",
+    "name": "Vastive: New Levels New Devils Tour",
+    "artists": [
+      "New Levels New Devils Tour"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807391+00:00"
+  },
+  {
+    "id": "19hz-485",
+    "name": "20 Years of Exit Records & 10 Years of Timedance",
+    "artists": [
+      "20 Years of Exit Records",
+      "10 Years of Timedance"
+    ],
+    "venue": "Public Works",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807399+00:00"
+  },
+  {
+    "id": "19hz-487",
+    "name": "Lenny Pearce's Usa Toddler Techno Tour - Part 2",
+    "artists": [
+      "Lenny Pearce's Usa Toddler Techno Tour - Part 2"
+    ],
+    "venue": "The Midway",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807414+00:00"
+  },
+  {
+    "id": "19hz-489",
+    "name": "Sara Landry Presents Eternalism",
+    "artists": [
+      "Sara Landry Presents Eternalism"
+    ],
+    "venue": "Palace of Fine Arts",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807429+00:00"
+  },
+  {
+    "id": "19hz-490",
+    "name": "Give Thanks Festival",
+    "artists": [
+      "Give Thanks Festival"
+    ],
+    "venue": "San Jose Convention Center",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807436+00:00"
+  },
+  {
+    "id": "19hz-492",
+    "name": "Nils Hoffmann",
+    "artists": [
+      "Nils Hoffmann"
+    ],
+    "venue": "Regency Ballroom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807450+00:00"
+  },
+  {
+    "id": "19hz-496",
+    "name": "The Floozies, Dirtwire",
+    "artists": [
+      "The Floozies",
+      "Dirtwire"
+    ],
+    "venue": "Uc Theatre",
+    "city": "Berkeley",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807479+00:00"
+  },
+  {
+    "id": "19hz-500",
+    "name": "Fisher, Chris Lorenzo, Partiboi69",
+    "artists": [
+      "Fisher",
+      "Chris Lorenzo",
+      "Partiboi69"
+    ],
+    "venue": "Moscone Center",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807509+00:00"
+  },
+  {
+    "id": "19hz-504",
+    "name": "Two-Am: Warehouse Afters Saturday 12.27",
+    "artists": [
+      "Warehouse Afters Saturday 12.27"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807538+00:00"
+  },
+  {
+    "id": "19hz-505",
+    "name": "Ofenbach",
+    "artists": [
+      "Ofenbach"
+    ],
+    "venue": "Rickshaw Stop",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807545+00:00"
+  },
+  {
+    "id": "19hz-506",
+    "name": "Fleetmac Wood presents Chiffon Dreams",
+    "artists": [
+      "Fleetmac Wood presents Chiffon Dreams"
+    ],
+    "venue": "Regency Ballroom",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807553+00:00"
+  },
+  {
+    "id": "19hz-507",
+    "name": "Death Guild",
+    "artists": [
+      "Death Guild"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807561+00:00"
+  },
+  {
+    "id": "19hz-508",
+    "name": "So House Your Evening So Far?",
+    "artists": [
+      "So House Your Evening So Far?"
+    ],
+    "venue": "The Valencia Room",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807570+00:00"
+  },
+  {
+    "id": "19hz-509",
+    "name": "Taco Tuesday Party",
+    "artists": [
+      "Taco Tuesday Party"
+    ],
+    "venue": "Kip's",
+    "city": "Berkeley",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807575+00:00"
+  },
+  {
+    "id": "19hz-511",
+    "name": "Pop-Up Tuesdays",
+    "artists": [
+      "Pop-Up Tuesdays"
+    ],
+    "venue": "BRIX 581",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807580+00:00"
+  },
+  {
+    "id": "19hz-512",
+    "name": "Run It Back",
+    "artists": [
+      "Run It Back"
+    ],
+    "venue": "F8",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807589+00:00"
+  },
+  {
+    "id": "19hz-513",
+    "name": "Boombox Happy Hour w/DJ Clave",
+    "artists": [
+      "Boombox Happy Hour w/DJ Clave"
+    ],
+    "venue": "Pop's Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807598+00:00"
+  },
+  {
+    "id": "19hz-514",
+    "name": "Weird Wednesdays",
+    "artists": [
+      "Weird Wednesdays"
+    ],
+    "venue": "Pop's Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807607+00:00"
+  },
+  {
+    "id": "19hz-515",
+    "name": "Italo Frisco w/Nino MSK",
+    "artists": [
+      "Italo Frisco w/Nino MSK"
+    ],
+    "venue": "Madrone Art Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807615+00:00"
+  },
+  {
+    "id": "19hz-518",
+    "name": "Lil Baby Crush",
+    "artists": [
+      "Lil Baby Crush"
+    ],
+    "venue": "Amber Lounge",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807629+00:00"
+  },
+  {
+    "id": "19hz-519",
+    "name": "BPM Thursdays",
+    "artists": [
+      "BPM Thursdays"
+    ],
+    "venue": "La Kalle Nightclub",
+    "city": "Sacramento",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807631+00:00"
+  },
+  {
+    "id": "19hz-520",
+    "name": "Afro Thursdays",
+    "artists": [
+      "Afro Thursdays"
+    ],
+    "venue": "F8",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807633+00:00"
+  },
+  {
+    "id": "19hz-521",
+    "name": "College Thursday",
+    "artists": [
+      "College Thursday"
+    ],
+    "venue": "Kip's",
+    "city": "Berkeley",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807635+00:00"
+  },
+  {
+    "id": "19hz-522",
+    "name": "Kandi Sesh Rooftop Party",
+    "artists": [
+      "Kandi Sesh Rooftop Party"
+    ],
+    "venue": "TBA",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807638+00:00"
+  },
+  {
+    "id": "19hz-523",
+    "name": "VV Select",
+    "artists": [
+      "VV Select"
+    ],
+    "venue": "Phonobar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807640+00:00"
+  },
+  {
+    "id": "19hz-524",
+    "name": "Prox. Happy Hour",
+    "artists": [
+      "Prox. Happy Hour"
+    ],
+    "venue": "Underground",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807642+00:00"
+  },
+  {
+    "id": "19hz-525",
+    "name": "Pull Up w/Dion Decibels",
+    "artists": [
+      "Pull Up w/Dion Decibels"
+    ],
+    "venue": "Hello Stranger Bar",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807644+00:00"
+  },
+  {
+    "id": "19hz-526",
+    "name": "Shrine at the Caravan w/Hex Embrace & C_Death",
+    "artists": [
+      "Shrine at the Caravan w/Hex Embrace",
+      "C_Death"
+    ],
+    "venue": "Caravan Lounge",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807646+00:00"
+  },
+  {
+    "id": "19hz-527",
+    "name": "CCVO",
+    "artists": [
+      "CCVO"
+    ],
+    "venue": "Underground",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807649+00:00"
+  },
+  {
+    "id": "19hz-528",
+    "name": "Pineapple Thursdays",
+    "artists": [
+      "Pineapple Thursdays"
+    ],
+    "venue": "Butter",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807651+00:00"
+  },
+  {
+    "id": "19hz-529",
+    "name": "discoesq",
+    "artists": [
+      "discoesq"
+    ],
+    "venue": "Phonobar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807653+00:00"
+  },
+  {
+    "id": "19hz-530",
+    "name": "El Chato ft Rafa S",
+    "artists": [
+      "El Chato ft Rafa S"
+    ],
+    "venue": "Mothership Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807655+00:00"
+  },
+  {
+    "id": "19hz-531",
+    "name": "DiscoTech",
+    "artists": [
+      "DiscoTech"
+    ],
+    "venue": "F8",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807657+00:00"
+  },
+  {
+    "id": "19hz-532",
+    "name": "Groove Global",
+    "artists": [
+      "Groove Global"
+    ],
+    "venue": "Blondie's Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807660+00:00"
+  },
+  {
+    "id": "19hz-533",
+    "name": "Playhouse Thursday: Oiwa, Clemans",
+    "artists": [
+      "Oiwa",
+      "Clemans"
+    ],
+    "venue": "Butter",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807662+00:00"
+  },
+  {
+    "id": "19hz-534",
+    "name": "Days Like This",
+    "artists": [
+      "Days Like This"
+    ],
+    "venue": "Lake Merritt Pergola",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807670+00:00"
+  },
+  {
+    "id": "19hz-535",
+    "name": "Listen: Joseph Lee, Alkemiss Erika",
+    "artists": [
+      "Joseph Lee",
+      "Alkemiss Erika"
+    ],
+    "venue": "Bergerac",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807678+00:00"
+  },
+  {
+    "id": "19hz-536",
+    "name": "DJ Showcase Night",
+    "artists": [
+      "DJ Showcase Night"
+    ],
+    "venue": "Melo Melo Kava Bar",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807685+00:00"
+  },
+  {
+    "id": "19hz-537",
+    "name": "Jus Dance ft Mr. V",
+    "artists": [
+      "Jus Dance ft Mr. V"
+    ],
+    "venue": "Cardiff & Cocktails",
+    "city": "Campbell",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807692+00:00"
+  },
+  {
+    "id": "19hz-538",
+    "name": "Rec Room Fridays",
+    "artists": [
+      "Rec Room Fridays"
+    ],
+    "venue": "Rec Room",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807700+00:00"
+  },
+  {
+    "id": "19hz-539",
+    "name": "Friday Party",
+    "artists": [
+      "Friday Party"
+    ],
+    "venue": "Kip's",
+    "city": "Berkeley",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807707+00:00"
+  },
+  {
+    "id": "19hz-540",
+    "name": "Got House?",
+    "artists": [
+      "Got House?"
+    ],
+    "venue": "Buzzworks",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807714+00:00"
+  },
+  {
+    "id": "19hz-541",
+    "name": "Joey Aliotti",
+    "artists": [
+      "Joey Aliotti"
+    ],
+    "venue": "MOTIV",
+    "city": "Santa Cruz",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807721+00:00"
+  },
+  {
+    "id": "19hz-542",
+    "name": "Get Busy w/DJ Baysik + Zmo + Cold SF",
+    "artists": [
+      "Get Busy w/DJ Baysik",
+      "Zmo",
+      "Cold SF"
+    ],
+    "venue": "El Rio",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807728+00:00"
+  },
+  {
+    "id": "19hz-543",
+    "name": "Tocadisco 1st Fridays: Hektor Perez, Nesto Fuentez",
+    "artists": [
+      "Hektor Perez",
+      "Nesto Fuentez"
+    ],
+    "venue": "BRIX 581",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807736+00:00"
+  },
+  {
+    "id": "19hz-544",
+    "name": "Fraktured & Friends",
+    "artists": [
+      "Fraktured",
+      "Friends"
+    ],
+    "venue": "Asiento",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807743+00:00"
+  },
+  {
+    "id": "19hz-545",
+    "name": "Paradigm Shift - Saturday Night House Special",
+    "artists": [
+      "Paradigm Shift - Saturday Night House Special"
+    ],
+    "venue": "BRIX",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807750+00:00"
+  },
+  {
+    "id": "19hz-546",
+    "name": "Love T.K.O.",
+    "artists": [
+      "Love T.K.O."
+    ],
+    "venue": "The Knockout",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807758+00:00"
+  },
+  {
+    "id": "19hz-547",
+    "name": "Tokyo '88",
+    "artists": [
+      "Tokyo '88"
+    ],
+    "venue": "The Rumpus Room",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807765+00:00"
+  },
+  {
+    "id": "19hz-548",
+    "name": "You Never Dance Alone: David Bu Hau, East Bay Jay, Olly",
+    "artists": [
+      "David Bu Hau",
+      "East Bay Jay",
+      "Olly"
+    ],
+    "venue": "BRIX 581",
+    "city": "Oakland",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807772+00:00"
+  },
+  {
+    "id": "19hz-549",
+    "name": "Future Sounds",
+    "artists": [
+      "Future Sounds"
+    ],
+    "venue": "Zhuzh",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807780+00:00"
+  },
+  {
+    "id": "19hz-550",
+    "name": "Spectrum Saturdays with Julius Papp & Friends",
+    "artists": [
+      "Spectrum Saturdays",
+      "Julius Papp",
+      "Friends"
+    ],
+    "venue": "Cardiff & Cocktails",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807787+00:00"
+  },
+  {
+    "id": "19hz-551",
+    "name": "Rec Room Saturdays",
+    "artists": [
+      "Rec Room Saturdays"
+    ],
+    "venue": "Rec Room",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807794+00:00"
+  },
+  {
+    "id": "19hz-552",
+    "name": "Social Saturday",
+    "artists": [
+      "Social Saturday"
+    ],
+    "venue": "Kip's",
+    "city": "Berkeley",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807802+00:00"
+  },
+  {
+    "id": "19hz-553",
+    "name": "Secret Psychedelica",
+    "artists": [
+      "Secret Psychedelica"
+    ],
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807809+00:00"
+  },
+  {
+    "id": "19hz-554",
+    "name": "UnderGround Market",
+    "artists": [
+      "UnderGround Market"
+    ],
+    "venue": "The Continental Bar Lounge & Patio",
+    "city": "San Jose",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807819+00:00"
+  },
+  {
+    "id": "19hz-555",
+    "name": "Upward",
+    "artists": [
+      "Upward"
+    ],
+    "venue": "Monroe",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807826+00:00"
+  },
+  {
+    "id": "19hz-556",
+    "name": "Hard Reset",
+    "artists": [
+      "Hard Reset"
+    ],
+    "venue": "Qbar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807834+00:00"
+  },
+  {
+    "id": "19hz-557",
+    "name": "Unplug",
+    "artists": [
+      "Unplug"
+    ],
+    "venue": "Cat Club",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807842+00:00"
+  },
+  {
+    "id": "19hz-558",
+    "name": "Stamina Sundays",
+    "artists": [
+      "Stamina Sundays"
+    ],
+    "venue": "F8",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807850+00:00"
+  },
+  {
+    "id": "19hz-559",
+    "name": "Vinyl Sundays",
+    "artists": [
+      "Vinyl Sundays"
+    ],
+    "venue": "Mars Bar",
+    "city": "San Francisco",
+    "country": "United States",
+    "date": "2025-08-01T21:18:30.807857+00:00"
+  }
+]
